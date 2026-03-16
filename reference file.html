@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>FilingsForU — Income Tax, GST, MCA & Compliance Experts | Pan India</title>
+<meta name="description" content="Expert-assisted Income Tax, GST, MCA, Audit & Export compliance services across India. Physical representation in Gurgaon & Bangalore. CA when your work demands it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════
+   DESIGN TOKENS
+═══════════════════════════════════════ */
+:root{
+  --navy:#0f1f3d;
+  --navy2:#162b54;
+  --navy3:#1e3a6e;
+  --blue:#2563eb;
+  --blue2:#1d4ed8;
+  --sky:#eff6ff;
+  --sky2:#dbeafe;
+  --sky3:#bfdbfe;
+  --amber:#b45309;
+  --amber2:#d97706;
+  --amber-bg:#fffbeb;
+  --amber-border:#fde68a;
+  --green:#065f46;
+  --green-bg:#ecfdf5;
+  --green-border:#a7f3d0;
+  --white:#fff;
+  --off:#f8fafc;
+  --off2:#f1f5f9;
+  --border:#e2e8f0;
+  --border2:#cbd5e1;
+  --text:#0f172a;
+  --soft:#334155;
+  --muted:#64748b;
+  --light:#94a3b8;
+  --teal:#0284c7;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden;line-height:1.6}
+a{text-decoration:none;color:inherit}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--off)}
+::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px}
+
+/* ═══════════════════════════════════════
+   TOP RIBBON
+═══════════════════════════════════════ */
+.ribbon{background:var(--navy);padding:8px 4%;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.r-left{display:flex;align-items:center;gap:20px}
+.r-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:3px 14px;font-size:11px;font-weight:600;letter-spacing:.5px;color:#93c5fd}
+.r-dot{width:6px;height:6px;border-radius:50%;background:#34d399;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.r-item{font-size:11px;color:rgba(255,255,255,.4);display:flex;align-items:center;gap:5px}
+.r-right{font-size:11px;color:rgba(255,255,255,.35)}
+.r-right a{color:#93c5fd;font-weight:600}
+
+/* ═══════════════════════════════════════
+   NAV
+═══════════════════════════════════════ */
+nav{position:sticky;top:0;z-index:500;background:rgba(255,255,255,.97);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 4%}
+.nav-in{max-width:1300px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:'Playfair Display',serif;font-size:26px;color:var(--navy);letter-spacing:-.3px}
+.logo span{color:var(--blue)}
+.nav-links{display:flex;align-items:center;gap:2px;list-style:none}
+.nav-links a{font-size:13px;font-weight:500;color:var(--muted);padding:7px 12px;border-radius:6px;transition:all .2s}
+.nav-links a:hover{color:var(--navy);background:var(--off)}
+.nav-cta{background:var(--navy)!important;color:#fff!important;padding:9px 22px!important;border-radius:7px;font-weight:600!important;font-size:13px!important;transition:background .2s,transform .2s!important}
+.nav-cta:hover{background:var(--navy2)!important;transform:translateY(-1px)!important}
+
+/* ═══════════════════════════════════════
+   HERO — FULL REDESIGN
+═══════════════════════════════════════ */
+.hero{background:var(--navy);padding:0;overflow:hidden;position:relative}
+.hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.04) 1px,transparent 1px);background-size:32px 32px;pointer-events:none}
+.hero-blob{position:absolute;top:-120px;right:-120px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,.1) 0%,transparent 65%);pointer-events:none}
+.hero-blob2{position:absolute;bottom:-80px;left:5%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,.06) 0%,transparent 65%);pointer-events:none}
+
+.hero-in{max-width:1300px;margin:0 auto;padding:70px 4%;display:grid;grid-template-columns:1fr 430px;gap:72px;align-items:start;position:relative;z-index:1}
+
+/* Hero Left */
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(37,99,235,.12);border:1px solid rgba(37,99,235,.25);border-radius:30px;padding:6px 18px;margin-bottom:26px}
+.hb-dot{width:7px;height:7px;border-radius:50%;background:#34d399;animation:pulse 2s infinite}
+.hb-text{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#93c5fd}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(38px,4.8vw,62px);color:#fff;line-height:1.1;letter-spacing:-.5px;margin-bottom:20px}
+.hero h1 em{font-style:italic;color:#60a5fa}
+.hero h1 .acc{color:#fbbf24}
+.hero-lead{font-size:16px;color:rgba(255,255,255,.58);line-height:1.8;max-width:530px;margin-bottom:32px;font-weight:300}
+.hero-geo{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:36px}
+.hgeo{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);border-radius:7px;padding:9px 16px;font-size:13px;font-weight:500;color:rgba(255,255,255,.8)}
+.hgeo-dot{width:6px;height:6px;border-radius:50%;background:#34d399}
+
+/* SERVICES SUMMARY GRID on hero */
+.hero-summary{margin-top:32px}
+.hs-title{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:16px}
+.hs-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hs-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:14px 16px;transition:background .2s,border-color .2s;cursor:default}
+.hs-card:hover{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14)}
+.hs-icon{font-size:20px;margin-bottom:8px;display:block}
+.hs-name{font-size:13px;font-weight:600;color:#fff;margin-bottom:5px}
+.hs-items{font-size:11px;color:rgba(255,255,255,.4);line-height:1.6}
+
+/* Hero Card */
+.hcard{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 32px 80px rgba(0,0,0,.45);position:sticky;top:84px}
+.hcard-top{background:var(--navy2);padding:22px 26px;border-bottom:1px solid rgba(255,255,255,.06)}
+.hcard-title{font-family:'Playfair Display',serif;font-size:20px;color:#fff;margin-bottom:3px}
+.hcard-sub{font-size:12px;color:rgba(255,255,255,.45)}
+.hcard-body{padding:22px 26px}
+.fg{margin-bottom:12px}
+.fg label{display:block;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.fg input,.fg select{width:100%;padding:11px 13px;background:var(--off);border:1.5px solid var(--border);border-radius:7px;font-family:'Inter',sans-serif;font-size:14px;color:var(--text);outline:none;transition:border-color .2s;-webkit-appearance:none}
+.fg input::placeholder{color:var(--light)}
+.fg input:focus,.fg select:focus{border-color:var(--blue);background:#fff}
+.fg select option{background:#fff}
+.tier-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+.tier-opt{padding:10px 6px;border-radius:7px;border:1.5px solid var(--border2);background:var(--off);font-family:'Inter',sans-serif;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;cursor:pointer;transition:all .2s;color:var(--muted);text-align:center}
+.tier-opt span{font-size:18px;display:block;margin-bottom:3px}
+.tier-opt.t1{color:var(--blue);border-color:var(--sky3);background:var(--sky)}
+.tier-opt.t1.sel,.tier-opt.t1:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.tier-opt.t2{color:var(--amber2);border-color:var(--amber-border);background:var(--amber-bg)}
+.tier-opt.t2.sel,.tier-opt.t2:hover{background:var(--amber2);color:#fff;border-color:var(--amber2)}
+.btn-hero{width:100%;padding:14px;border:none;border-radius:8px;background:var(--navy);color:#fff;font-family:'Playfair Display',serif;font-size:18px;cursor:pointer;transition:background .2s,transform .2s;margin-top:4px}
+.btn-hero:hover{background:var(--navy2);transform:translateY(-1px)}
+.hcard-note{font-size:10px;color:var(--light);text-align:center;margin-top:9px;line-height:1.5}
+.hcard-trust{display:flex;gap:12px;margin-top:14px;padding-top:14px;border-top:1px solid var(--border)}
+.ht-item{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--muted);font-weight:500;flex:1;justify-content:center}
+
+/* ═══════════════════════════════════════
+   STATS STRIP
+═══════════════════════════════════════ */
+.stats{background:var(--off);border-bottom:1px solid var(--border);padding:28px 4%}
+.stats-in{max-width:1300px;margin:0 auto;display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;gap:20px}
+.stat{display:flex;align-items:center;gap:12px}
+.stat-icon{width:42px;height:42px;border-radius:9px;background:#fff;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.stat-n{font-family:'Playfair Display',serif;font-size:22px;color:var(--navy);line-height:1}
+.stat-l{font-size:11px;color:var(--muted);margin-top:2px}
+
+/* ═══════════════════════════════════════
+   SECTION BASE
+═══════════════════════════════════════ */
+section{padding:90px 4%}
+.w{max-width:1300px;margin:0 auto}
+.ey{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.ey::before{content:'';display:block;width:28px;height:3px;background:var(--blue);border-radius:2px}
+.ey-t{font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--blue)}
+.sh{font-family:'Playfair Display',serif;font-size:clamp(28px,3.2vw,44px);color:var(--navy);line-height:1.12;letter-spacing:-.3px;margin-bottom:14px}
+.sh em{font-style:italic;color:var(--blue)}
+.sh .gold{color:var(--amber2)}
+.ss{font-size:15px;color:var(--soft);line-height:1.8;max-width:560px;font-weight:300;margin-bottom:52px}
+
+/* ═══════════════════════════════════════
+   SERVICES TABS — FOUR PRACTICE AREAS
+═══════════════════════════════════════ */
+#services{background:#fff}
+.area-tabs{display:flex;gap:4px;margin-bottom:40px;background:var(--off);border:1px solid var(--border);border-radius:10px;padding:5px;width:fit-content;flex-wrap:wrap}
+.atab{padding:10px 22px;border-radius:7px;font-size:13px;font-weight:600;cursor:pointer;color:var(--muted);transition:all .2s;border:none;background:transparent;font-family:'Inter',sans-serif}
+.atab.on{background:var(--navy);color:#fff}
+.atab:hover:not(.on){color:var(--navy)}
+
+.apanel{display:none}
+.apanel.on{display:block}
+.area-intro{background:var(--off);border:1px solid var(--border);border-radius:12px;padding:24px 28px;margin-bottom:32px;display:flex;gap:20px;align-items:flex-start}
+.ai-icon{font-size:32px;flex-shrink:0}
+.ai-title{font-family:'Playfair Display',serif;font-size:20px;color:var(--navy);margin-bottom:6px}
+.ai-desc{font-size:13.5px;color:var(--soft);line-height:1.75;font-weight:300}
+.ai-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.ai-pill{font-size:11px;padding:3px 10px;border-radius:4px;background:var(--sky);color:var(--blue);border:1px solid var(--sky2);font-weight:600}
+.ai-pill.gold{background:var(--amber-bg);color:var(--amber);border-color:var(--amber-border)}
+
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.sc{background:#fff;padding:26px 22px;transition:background .2s;cursor:default}
+.sc:hover{background:var(--off)}
+.sc-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:13px}
+.sc-ico{width:44px;height:44px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:20px;background:var(--off);border:1px solid var(--border)}
+.sc-badge{font-size:9px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:3px 9px;border-radius:20px}
+.sc-badge.a{background:var(--sky);color:var(--blue);border:1px solid var(--sky2)}
+.sc-badge.c{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-border)}
+.sc-badge.g{background:var(--green-bg);color:var(--green);border:1px solid var(--green-border)}
+.sc-name{font-family:'Playfair Display',serif;font-size:16px;color:var(--navy);margin-bottom:7px;line-height:1.3}
+.sc-desc{font-size:12.5px;color:var(--muted);line-height:1.65;font-weight:300}
+.sc-time{display:flex;align-items:flex-start;gap:5px;margin-top:11px;font-size:11px;color:var(--soft);font-weight:500;line-height:1.4}
+.sc-time::before{content:'⏱';font-size:11px;flex-shrink:0}
+.sc-docs{margin-top:9px;padding:8px 11px;background:var(--off);border:1px solid var(--border);border-radius:6px;font-size:11px;color:var(--muted);line-height:1.55}
+.sc-docs strong{display:block;font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--soft);margin-bottom:3px}
+.sc-rep{margin-top:9px;display:flex;align-items:center;gap:5px;font-size:11px;font-weight:600}
+.sc-rep.pan{color:var(--teal)}
+.sc-rep.phy{color:var(--amber2)}
+
+/* ═══════════════════════════════════════
+   TIERS
+═══════════════════════════════════════ */
+#tiers{background:var(--off)}
+.tiers-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:52px}
+.tc{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:box-shadow .2s,transform .2s}
+.tc:hover{box-shadow:0 16px 48px rgba(0,0,0,.08);transform:translateY(-3px)}
+.tc-top{height:4px}
+.tc-top.b{background:linear-gradient(90deg,var(--blue),var(--teal))}
+.tc-top.g{background:linear-gradient(90deg,var(--amber2),#f59e0b)}
+.tc-head{padding:30px 30px 20px}
+.tc-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 13px;border-radius:20px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px}
+.tc-badge.b{background:var(--sky);color:var(--blue);border:1px solid var(--sky2)}
+.tc-badge.g{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-border)}
+.tc-name{font-family:'Playfair Display',serif;font-size:26px;color:var(--navy);margin-bottom:8px}
+.tc-desc{font-size:13.5px;color:var(--soft);line-height:1.7;font-weight:300}
+.tc-body{padding:0 30px 30px}
+.tc-ul{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:24px}
+.tc-ul li{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:var(--soft);line-height:1.5}
+.ck{width:20px;height:20px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:800;margin-top:1px}
+.ck.b{background:var(--sky);color:var(--blue)}
+.ck.g{background:var(--amber-bg);color:var(--amber)}
+.tc-suits{background:var(--off);border:1px solid var(--border);border-radius:9px;padding:14px;margin-bottom:22px}
+.tc-suits-t{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:9px}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:11px;padding:3px 9px;border-radius:4px;background:#fff;border:1px solid var(--border);color:var(--muted)}
+.btn-tc{display:block;text-align:center;padding:13px;border-radius:8px;font-family:'Playfair Display',serif;font-size:17px;transition:all .2s}
+.btn-tc.b{background:var(--navy);color:#fff}
+.btn-tc.b:hover{background:var(--navy2)}
+.btn-tc.g{background:linear-gradient(135deg,var(--amber2),#b45309);color:#fff}
+.btn-tc.g:hover{opacity:.9;transform:translateY(-1px)}
+
+/* ═══════════════════════════════════════
+   GEOGRAPHY SECTION
+═══════════════════════════════════════ */
+#geo{background:var(--navy)}
+#geo .sh{color:#fff}
+#geo .sh em{color:#60a5fa}
+#geo .ey::before{background:#60a5fa}
+#geo .ey-t{color:#60a5fa}
+#geo .ss{color:rgba(255,255,255,.45)}
+.geo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.geo-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:28px 26px;transition:background .2s}
+.geo-card:hover{background:rgba(255,255,255,.07)}
+.geo-card.wide{grid-column:1/-1;padding:24px 28px}
+.geo-icon{font-size:28px;margin-bottom:14px}
+.geo-name{font-family:'Playfair Display',serif;font-size:22px;color:#fff;margin-bottom:4px}
+.geo-sub{font-size:12px;color:rgba(255,255,255,.35);margin-bottom:16px}
+.geo-tag{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:20px;font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;margin-bottom:14px}
+.geo-tag.full{background:rgba(52,211,153,.1);color:#34d399;border:1px solid rgba(52,211,153,.2)}
+.geo-tag.phy{background:rgba(251,191,36,.1);color:#fbbf24;border:1px solid rgba(251,191,36,.2)}
+.geo-rows{display:flex;flex-direction:column;gap:8px}
+.geo-row{display:flex;align-items:flex-start;gap:9px;font-size:13px;color:rgba(255,255,255,.5)}
+.geo-row::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--teal);flex-shrink:0;margin-top:5px}
+.geo-note{font-size:12px;color:rgba(255,255,255,.3);line-height:1.6;margin-top:14px;padding:13px 15px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);border-radius:8px}
+.geo-wide-inner{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.geo-wide-left{flex:1;min-width:200px}
+.geo-wide-title{font-family:'Playfair Display',serif;font-size:22px;color:#fff;margin-bottom:8px}
+.geo-wide-sub{font-size:13px;color:rgba(255,255,255,.45);line-height:1.75}
+.geo-wide-services{display:flex;flex-wrap:wrap;gap:7px;flex:2}
+.gws{font-size:12px;padding:5px 13px;border-radius:5px;background:rgba(37,99,235,.1);border:1px solid rgba(37,99,235,.2);color:#93c5fd;font-weight:500}
+
+/* ═══════════════════════════════════════
+   WHY US
+═══════════════════════════════════════ */
+#why{background:#fff}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-top:52px}
+.wc{background:#fff;padding:30px 24px;transition:background .2s}
+.wc:hover{background:var(--off)}
+.wc-ico{font-size:28px;margin-bottom:16px}
+.wc-t{font-size:15px;font-weight:700;color:var(--navy);margin-bottom:10px}
+.wc-d{font-size:13px;color:var(--muted);line-height:1.75;font-weight:300}
+.wc-tag{display:inline-flex;align-items:center;gap:5px;margin-top:14px;padding:4px 10px;border-radius:20px;font-size:10px;font-weight:700;background:var(--sky);color:var(--blue);border:1px solid var(--sky2)}
+
+/* ═══════════════════════════════════════
+   TIMELINES
+═══════════════════════════════════════ */
+#timeline{background:var(--off)}
+.tl-intro{background:#fff;border:1px solid var(--border);border-radius:9px;padding:14px 18px;margin-bottom:36px;font-size:13px;color:var(--soft);line-height:1.7;display:flex;align-items:flex-start;gap:10px}
+.tl-intro::before{content:'ℹ️';font-size:18px;flex-shrink:0}
+.tl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.tl-c{background:#fff;padding:20px 18px;transition:background .2s}
+.tl-c:hover{background:var(--off)}
+.tl-ico{font-size:22px;margin-bottom:11px}
+.tl-svc{font-size:13px;font-weight:600;color:var(--navy);margin-bottom:5px}
+.tl-time{font-family:'Playfair Display',serif;font-size:22px;color:var(--blue);line-height:1;margin-bottom:5px}
+.tl-note{font-size:11px;color:var(--light);line-height:1.5}
+.tl-flag{display:inline-block;margin-top:7px;padding:2px 8px;border-radius:3px;font-size:10px;font-weight:600}
+.tl-flag.g{background:var(--green-bg);color:var(--green)}
+.tl-flag.a{background:var(--amber-bg);color:var(--amber)}
+.tl-flag.r{background:#fef2f2;color:#b91c1c}
+
+/* ═══════════════════════════════════════
+   FAQ
+═══════════════════════════════════════ */
+#faq{background:#fff}
+.faq-lay{display:grid;grid-template-columns:260px 1fr;gap:52px;align-items:start;margin-top:0}
+.faq-side{position:sticky;top:88px}
+.faq-side-title{font-family:'Playfair Display',serif;font-size:20px;color:var(--navy);margin-bottom:10px}
+.faq-side-sub{font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:18px;font-weight:300}
+.faq-cats{display:flex;flex-direction:column;gap:3px}
+.fcat{display:flex;align-items:center;gap:9px;padding:10px 13px;border-radius:7px;font-size:13px;font-weight:500;color:var(--muted);cursor:pointer;border:none;background:transparent;font-family:'Inter',sans-serif;text-align:left;width:100%;transition:all .2s}
+.fcat:hover{background:var(--off);color:var(--navy)}
+.fcat.on{background:var(--sky);color:var(--blue);font-weight:600}
+.fcat-ico{font-size:15px;flex-shrink:0}
+.faq-wa{margin-top:22px;background:var(--off);border:1px solid var(--border);border-radius:10px;padding:16px}
+.faq-wa-t{font-size:13px;font-weight:600;color:var(--navy);margin-bottom:4px}
+.faq-wa-s{font-size:12px;color:var(--muted);margin-bottom:11px;line-height:1.5}
+.btn-wa{display:inline-flex;align-items:center;gap:6px;background:#25D366;color:#fff;padding:9px 16px;border-radius:7px;font-size:12px;font-weight:700;font-family:'Inter',sans-serif;transition:opacity .2s}
+.btn-wa:hover{opacity:.85}
+
+.fpanel{display:none}
+.fpanel.on{display:block}
+.faq-list{display:flex;flex-direction:column;gap:3px}
+.fi{background:#fff;border:1px solid var(--border);border-radius:9px;overflow:hidden;transition:box-shadow .2s}
+.fi:hover{box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.fi-q{padding:17px 20px;font-size:14px;font-weight:600;color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;transition:background .15s;user-select:none;line-height:1.4}
+.fi-q:hover{background:var(--off)}
+.fi-ico{width:24px;height:24px;flex-shrink:0;border-radius:50%;background:var(--sky);border:1.5px solid var(--sky2);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--blue);transition:transform .3s;margin-top:1px}
+.fi.open .fi-ico{transform:rotate(45deg)}
+.fi-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.fi.open .fi-a{max-height:800px}
+.fi-ai{padding:0 20px 18px;border-top:1px solid var(--border);padding-top:15px;font-size:13.5px;color:var(--soft);line-height:1.8;font-weight:300}
+.fi-ai strong{color:var(--navy);font-weight:600}
+.fi-ai ul,.fi-ai ol{margin:10px 0 10px 20px;display:flex;flex-direction:column;gap:5px}
+.fi-ai li{font-size:13px;color:var(--muted)}
+.fi-tip{display:flex;gap:9px;align-items:flex-start;margin-top:13px;padding:11px 15px;background:var(--sky);border-radius:7px;font-size:12.5px;color:var(--blue);line-height:1.55;font-weight:500}
+
+/* ═══════════════════════════════════════
+   CONTACT
+═══════════════════════════════════════ */
+#contact{background:var(--off)}
+.contact-grid{display:grid;grid-template-columns:1fr 470px;gap:72px;align-items:start;margin-top:52px}
+.c-left{display:flex;flex-direction:column;gap:18px}
+.ci{background:#fff;border:1px solid var(--border);border-radius:11px;padding:18px 20px;display:flex;gap:13px;align-items:flex-start;transition:box-shadow .2s}
+.ci:hover{box-shadow:0 4px 16px rgba(0,0,0,.07)}
+.ci-ico{width:40px;height:40px;border-radius:9px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:18px;background:var(--sky);border:1px solid var(--sky2)}
+.ci-l{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.ci-v{font-size:15px;font-weight:600;color:var(--navy)}
+.ci-s{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.5}
+.c-pledge{background:var(--navy);border-radius:12px;padding:22px 24px;margin-top:4px}
+.cp-t{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#93c5fd;margin-bottom:10px}
+.cp-d{font-size:13px;color:rgba(255,255,255,.5);line-height:1.75;font-weight:300}
+
+.c-form{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 16px 48px rgba(0,0,0,.07)}
+.cf-top{background:var(--navy);padding:24px 28px}
+.cf-t{font-family:'Playfair Display',serif;font-size:21px;color:#fff;margin-bottom:3px}
+.cf-s{font-size:12px;color:rgba(255,255,255,.4)}
+.cf-body{padding:24px 28px;display:flex;flex-direction:column;gap:12px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.fg textarea{width:100%;padding:11px 13px;background:var(--off);border:1.5px solid var(--border);border-radius:7px;font-family:'Inter',sans-serif;font-size:14px;color:var(--text);outline:none;resize:vertical;min-height:88px;transition:border-color .2s}
+.fg textarea::placeholder{color:var(--light)}
+.fg textarea:focus{border-color:var(--blue)}
+.btn-submit{width:100%;padding:14px;border:none;border-radius:8px;background:var(--navy);color:#fff;font-family:'Playfair Display',serif;font-size:18px;cursor:pointer;transition:background .2s,transform .2s}
+.btn-submit:hover{background:var(--navy2);transform:translateY(-1px)}
+.cf-note{font-size:10px;color:var(--light);text-align:center;line-height:1.5}
+
+/* ═══════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════ */
+footer{background:var(--navy);padding:64px 4% 32px}
+.foot-in{max-width:1300px;margin:0 auto}
+.ft{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:48px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.06);margin-bottom:28px}
+.f-logo{font-family:'Playfair Display',serif;font-size:26px;color:#fff;margin-bottom:12px}
+.f-logo span{color:#60a5fa}
+.f-about{font-size:13px;color:rgba(255,255,255,.38);line-height:1.75;font-weight:300;margin-bottom:16px}
+.f-locs{display:flex;gap:7px;flex-wrap:wrap}
+.floc{font-size:11px;padding:3px 11px;border-radius:4px;background:rgba(96,165,250,.08);border:1px solid rgba(96,165,250,.15);color:#93c5fd}
+.f-ct{font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#93c5fd;margin-bottom:15px}
+.f-ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.f-ul a{font-size:13px;color:rgba(255,255,255,.38);transition:color .2s;font-weight:300}
+.f-ul a:hover{color:#fff}
+.fb{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px}
+.f-copy{font-size:12px;color:rgba(255,255,255,.22)}
+.f-disc{font-size:11px;color:rgba(255,255,255,.18);font-style:italic;max-width:520px;line-height:1.6}
+
+/* ═══════════════════════════════════════
+   WA FLOAT
+═══════════════════════════════════════ */
+.wa{position:fixed;bottom:26px;right:26px;z-index:300;opacity:0;transition:opacity .3s;pointer-events:none}
+.wa.show{opacity:1;pointer-events:auto}
+.wa-btn{display:flex;align-items:center;gap:9px;background:#25D366;color:#fff;padding:12px 22px;border-radius:40px;font-family:'Inter',sans-serif;font-size:13px;font-weight:700;box-shadow:0 4px 20px rgba(37,211,102,.35);transition:transform .2s,box-shadow .2s}
+.wa-btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(37,211,102,.45)}
+
+/* ═══════════════════════════════════════
+   ANIMATIONS
+═══════════════════════════════════════ */
+.up{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+.up.in{opacity:1;transform:none}
+
+/* ═══════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════ */
+@media(max-width:1100px){
+  .hero-in,.tiers-grid,.contact-grid{grid-template-columns:1fr}
+  .geo-grid{grid-template-columns:1fr 1fr}
+  .geo-card.wide{grid-column:1/-1}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .faq-lay{grid-template-columns:1fr;gap:32px}
+  .faq-side{position:static}
+  .ft{grid-template-columns:1fr 1fr 1fr}
+}
+@media(max-width:680px){
+  .r-item,.r-right{display:none}
+  .nav-links{display:none}
+  .hs-grid,.geo-grid{grid-template-columns:1fr}
+  .geo-card.wide{grid-column:auto}
+  .area-tabs{overflow-x:auto;width:100%;flex-wrap:nowrap}
+  .why-grid{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr}
+  .ft{grid-template-columns:1fr}
+  .tl-grid{grid-template-columns:1fr 1fr}
+  section{padding:60px 4%}
+}
+</style>
+</head>
+<body>
+
+<!-- RIBBON -->
+<div class="ribbon">
+  <div class="r-left">
+    <span class="r-pill"><span class="r-dot"></span>Pan India Filings · Physical Representation in Gurgaon & Bangalore</span>
+    <span class="r-item">📞 Mon–Sat  9 AM – 7 PM IST</span>
+    <span class="r-item">⚡ WhatsApp Response in 2–3 Hours</span>
+  </div>
+  <div class="r-right">New to compliance? <a href="#faq">Read our FAQs →</a></div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-in">
+    <a href="#" class="logo">Filings<span>ForU</span></a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#tiers">How It Works</a></li>
+      <li><a href="#timeline">Timelines</a></li>
+      <li><a href="#geo">Coverage</a></li>
+      <li><a href="#faq">FAQs</a></li>
+      <li><a href="#contact" class="nav-cta">Free Consultation</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════
+     HERO — COMPREHENSIVE FIRST IMPRESSION
+══════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-blob"></div><div class="hero-blob2"></div>
+  <div class="hero-in">
+
+    <!-- Left: Full Service Summary -->
+    <div class="up">
+      <div class="hero-badge"><span class="hb-dot"></span><span class="hb-text">Expert Tax, GST, MCA & Compliance Services — Pan India</span></div>
+      <h1>Your Trusted Partner for<br><em>Income Tax, GST,</em><br>MCA & <span class="acc">Compliance</span></h1>
+      <p class="hero-lead">From routine ITR filing to complex GST litigation, statutory audits to export registrations — FilingsForU provides end-to-end compliance services for individuals, businesses, startups and corporates. Our professionals handle your work; a CA steps in only when the law demands it.</p>
+
+      <div class="hero-geo">
+        <div class="hgeo"><span class="hgeo-dot"></span>Pan India — All Filings &amp; Online Representations</div>
+        <div class="hgeo" style="border-color:rgba(251,191,36,.2)"><span class="hgeo-dot" style="background:#fbbf24"></span>Bangalore &amp; Gurgaon — Physical Hearings</div>
+      </div>
+
+      <!-- Four Practice Areas Summary -->
+      <div class="hero-summary">
+        <div class="hs-title">Four Practice Areas — Comprehensive Coverage</div>
+        <div class="hs-grid">
+
+          <div class="hs-card">
+            <span class="hs-icon">📊</span>
+            <div class="hs-name">Income Tax</div>
+            <div class="hs-items">ITR Filing (Salaried, Business, NRI) · TDS Returns · Tax Audit Sec 44AB · IT Notices &amp; Demands · Appeals before CIT(A) &amp; ITAT · Tax Litigation — Pan India Online + Physical in Gurgaon &amp; Bangalore</div>
+          </div>
+
+          <div class="hs-card">
+            <span class="hs-icon">🧾</span>
+            <div class="hs-name">GST</div>
+            <div class="hs-items">GST Registration · GSTR-1, 3B, 9, 9C · Amendments &amp; Cancellation · LUT for Exporters · GST Refund for Exporters · Show Cause Notices · Departmental Audit (Sec 65/66) · GST Appeals — Pan India Online + Physical in Gurgaon &amp; Bangalore</div>
+          </div>
+
+          <div class="hs-card">
+            <span class="hs-icon">🏛️</span>
+            <div class="hs-name">MCA &amp; Corporate</div>
+            <div class="hs-items">Company / LLP / OPC Registration · Annual Filings — AOC-4, MGT-7 · Director KYC · Company Amendments · Strike Off · MSME / Udyam Registration · Statutory Audit · Audit Report &amp; Financials · Company Compliance</div>
+          </div>
+
+          <div class="hs-card">
+            <span class="hs-icon">🌐</span>
+            <div class="hs-name">Export &amp; Audit</div>
+            <div class="hs-items">IEC Code (DGFT) · ICEGATE Registration · LUT Filing · GST Refund for Exporters · FSSAI, Shop Act, BBMP (Bangalore) · Audit &amp; Assurance · Statutory Audit · Internal Audit · Audit Report Certification</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Consultation Card -->
+    <div class="hcard up">
+      <div class="hcard-top">
+        <div class="hcard-title">Free Consultation</div>
+        <div class="hcard-sub">Tell us your requirement — we respond on WhatsApp in 2–3 hours</div>
+      </div>
+      <div class="hcard-body">
+        <div class="tier-row">
+          <button class="tier-opt t1 sel"><span>⚡</span>Assisted Filing</button>
+          <button class="tier-opt t2"><span>🎓</span>CA-Reviewed</button>
+        </div>
+        <div class="fg"><label>Full Name</label><input type="text" placeholder="Your name"></div>
+        <div class="fg"><label>Phone / WhatsApp *</label><input type="tel" placeholder="+91 98XXX XXXXX"></div>
+        <div class="fg">
+          <label>Service Area</label>
+          <select>
+            <option value="">Select practice area</option>
+            <optgroup label="── Income Tax">
+              <option>ITR Filing – Salaried / Individual</option>
+              <option>ITR Filing – Business / Professional</option>
+              <option>TDS Return (24Q / 26Q / 27Q)</option>
+              <option>IT Notice / Demand Reply</option>
+              <option>Tax Audit – Section 44AB (CA)</option>
+              <option>IT Appeal / ITAT (CA)</option>
+            </optgroup>
+            <optgroup label="── GST">
+              <option>GST Registration</option>
+              <option>GST Return Filing</option>
+              <option>GST Annual Return (GSTR-9 / 9C)</option>
+              <option>LUT Filing for Exporters</option>
+              <option>GST Refund for Exporters</option>
+              <option>GST Show Cause Notice / SCN</option>
+              <option>GST Departmental Audit (Sec 65/66)</option>
+              <option>GST Appeal (CA)</option>
+            </optgroup>
+            <optgroup label="── MCA / Corporate">
+              <option>Company / LLP / OPC Registration</option>
+              <option>MCA Annual Filings</option>
+              <option>Director KYC / DIN</option>
+              <option>MSME / Udyam Registration</option>
+              <option>Statutory Audit (CA)</option>
+              <option>Audit Report &amp; Financials</option>
+            </optgroup>
+            <optgroup label="── Export / Import">
+              <option>IEC Code Registration (DGFT)</option>
+              <option>ICEGATE Registration</option>
+              <option>LUT Filing for Exporters</option>
+              <option>GST Refund for Exporters</option>
+            </optgroup>
+            <optgroup label="── Local (Bangalore)">
+              <option>BBMP Trade Licence (Bangalore)</option>
+              <option>FSSAI Registration / Licence</option>
+              <option>Karnataka Shop Act / Professional Tax</option>
+            </optgroup>
+            <option>Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label>Your Location</label>
+          <select>
+            <option value="">Select</option>
+            <option>Bangalore</option>
+            <option>Gurgaon</option>
+            <option>Delhi NCR</option>
+            <option>Mumbai</option>
+            <option>Other City (Pan India filing)</option>
+          </select>
+        </div>
+        <button class="btn-hero">Get Free Consultation →</button>
+        <p class="hcard-note">No payment needed. We send a clear plan, timeline &amp; fee on WhatsApp — no obligation to proceed.</p>
+        <div class="hcard-trust">
+          <div class="ht-item">✅ No Hidden Fees</div>
+          <div class="ht-item">🔒 Confidential</div>
+          <div class="ht-item">⚡ 2–3 hr Reply</div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /hero-in -->
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stats-in">
+    <div class="stat"><div class="stat-icon">📋</div><div><div class="stat-n">5,000+</div><div class="stat-l">Filings Completed</div></div></div>
+    <div class="stat"><div class="stat-icon">🗺️</div><div><div class="stat-n">Pan India</div><div class="stat-l">Online Filing Coverage</div></div></div>
+    <div class="stat"><div class="stat-icon">🎓</div><div><div class="stat-n">CA Network</div><div class="stat-l">When Your Work Demands It</div></div></div>
+    <div class="stat"><div class="stat-icon">📍</div><div><div class="stat-n">2 Cities</div><div class="stat-l">Physical Representation</div></div></div>
+    <div class="stat"><div class="stat-icon">💬</div><div><div class="stat-n">2–3 Hrs</div><div class="stat-l">WhatsApp Response</div></div></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     FOUR PRACTICE AREAS (DETAILED TABS)
+══════════════════════════════════════ -->
+<section id="services">
+  <div class="w">
+    <div class="ey up"><div class="ey-t">Four Practice Areas</div></div>
+    <h2 class="sh up">Comprehensive Services Across<br><em>Every Area of Tax &amp; Compliance</em></h2>
+    <p class="ss up">Pan India for all filings and online proceedings. Physical representation at departmental hearings and appellate authorities available in Bangalore and Gurgaon.</p>
+
+    <div class="area-tabs up">
+      <button class="atab on" onclick="showArea('it',this)">📊 Income Tax</button>
+      <button class="atab" onclick="showArea('gst',this)">🧾 GST</button>
+      <button class="atab" onclick="showArea('mca',this)">🏛️ MCA &amp; Corporate</button>
+      <button class="atab" onclick="showArea('export',this)">🌐 Export, Audit &amp; Other</button>
+    </div>
+
+    <!-- ─────── INCOME TAX ─────── -->
+    <div id="it" class="apanel on">
+      <div class="area-intro">
+        <div class="ai-icon">📊</div>
+        <div>
+          <div class="ai-title">Income Tax — Filing, Compliance &amp; Litigation</div>
+          <div class="ai-desc">Complete Income Tax services for individuals, salaried employees, professionals, businesses, companies, partnerships, and NRIs. From straightforward ITR filing to complex assessments, tax audits, and litigation before CIT(A) and ITAT. All filings handled pan India; physical hearings available in Bangalore and Gurgaon.</div>
+          <div class="ai-pills">
+            <span class="ai-pill">Pan India — All Filings</span>
+            <span class="ai-pill">Pan India — Online Representations</span>
+            <span class="ai-pill gold">Gurgaon &amp; Bangalore — Physical Hearings</span>
+          </div>
+        </div>
+      </div>
+      <div class="svc-grid">
+        <div class="sc"><div class="sc-head"><div class="sc-ico">📋</div><span class="sc-badge a">Assisted</span></div><div class="sc-name">ITR Filing — Salaried &amp; Individuals</div><div class="sc-desc">Income Tax Return filing for salaried employees, pensioners, and individuals with income from salary, house property, capital gains (STCG/LTCG on shares, property, mutual funds), fixed deposits, and other sources. ITR-1 through ITR-3. Old vs new regime comparison done on every filing.</div><div class="sc-time">3–5 working days after complete documents received</div><div class="sc-docs"><strong>Documents</strong>Form-16, Form 26AS / AIS, bank statements, capital gains statements, investment proofs (80C, 80D, NPS), home loan certificate if applicable</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">🏢</div><span class="sc-badge a">Assisted</span></div><div class="sc-name">ITR Filing — Business, Professional &amp; NRI</div><div class="sc-desc">ITR-3 and ITR-4 for proprietorship businesses, freelancers, consultants, doctors, and lawyers under presumptive tax (44AD/44ADA) or regular books. NRI-specific filings covering foreign income, DTAA relief, TRC applications, and Schedule FSI. Company and LLP ITR filings also handled.</div><div class="sc-time">5–8 working days after books / data received</div><div class="sc-docs"><strong>Documents</strong>P&amp;L summary / books, bank statements (all accounts), GST returns, TDS certificates, Form 26AS, foreign income documents for NRI</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">📊</div><span class="sc-badge a">Assisted</span></div><div class="sc-name">TDS Return Filing (24Q / 26Q / 27Q)</div><div class="sc-desc">Quarterly TDS return filing for employers and businesses. Form 24Q (salary TDS), 26Q (non-salary payments — contractors, professionals, rent, commission), and 27Q (NRI payments). Includes challan reconciliation, deductee-wise data, correction returns for past errors, and Form 16 / 16A generation.</div><div class="sc-time">4–6 working days after data receipt</div><div class="sc-docs"><strong>Documents</strong>Salary register / payment details, TAN, deductee PAN list, ITNS-281 challan proofs, previous quarter returns for corrections</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">🔔</div><span class="sc-badge a">Assisted</span></div><div class="sc-name">IT Notice &amp; Demand Reply</div><div class="sc-desc">Drafting and filing responses for all types of Income Tax notices: 143(1) intimations with demand, 139(9) defective return notices, 245 set-off notices, 148A pre-SCN for reassessment, scrutiny under 143(2), and outstanding demand queries. Includes rectification applications under Section 154 and grievance submissions.</div><div class="sc-time">3–7 working days depending on notice type</div><div class="sc-docs"><strong>Documents</strong>Copy of notice, original ITR, Form 26AS for relevant year, supporting documents for specific issue raised</div><div class="sc-rep pan">🌐 Pan India — Online</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">🧮</div><span class="sc-badge c">CA Required</span></div><div class="sc-name">Tax Audit — Section 44AB</div><div class="sc-desc">Statutory audit by a CA for businesses with turnover exceeding ₹1 crore (₹10 crore for 95%+ digital transactions) and professionals with receipts above ₹50 lakh. Includes Form 3CA/3CB, Form 3CD preparation, verification of books, and CA certification. Due 30 September of assessment year. Penalty for non-compliance: 0.5% of turnover or ₹1.5L.</div><div class="sc-time">15–25 working days after complete books received</div><div class="sc-docs"><strong>Documents</strong>Full books of accounts, P&amp;L, balance sheet, bank statements, fixed asset register, previous year 3CD</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">⚖️</div><span class="sc-badge c">CA Required</span></div><div class="sc-name">Income Tax Appeal &amp; Litigation</div><div class="sc-desc">Drafting grounds of appeal, written submissions, and representation before Commissioner of Income Tax (Appeals) [CIT(A)] and Income Tax Appellate Tribunal (ITAT) for disputed assessments, penalty orders, additions, and demands. Includes e-proceedings representation online across India and in-person hearings in Bangalore and Gurgaon.</div><div class="sc-time">Ongoing — varies by case and hearing dates</div><div class="sc-docs"><strong>Documents</strong>Assessment / penalty order, demand notice, ITR and computation, Form 26AS, books of accounts, prior correspondence</div><div class="sc-rep phy">🌐 Online Pan India &nbsp;|&nbsp; 📍 Physical: Bangalore &amp; Gurgaon</div></div>
+      </div>
+    </div>
+
+    <!-- ─────── GST ─────── -->
+    <div id="gst" class="apanel">
+      <div class="area-intro">
+        <div class="ai-icon">🧾</div>
+        <div>
+          <div class="ai-title">GST — Registration, Returns, Refunds, Audit &amp; Litigation</div>
+          <div class="ai-desc">Full-spectrum GST services covering routine compliance (registration, GSTR-1/3B/9/9C), exporter-specific services (LUT, GST refunds, ICEGATE), departmental audit handling (Sections 65 &amp; 66), and litigation including SCN replies, appeals and tribunal proceedings. All GST filings and online matters handled pan India; physical representation at GST offices in Bangalore and Gurgaon.</div>
+          <div class="ai-pills">
+            <span class="ai-pill">Pan India — All GST Filings</span>
+            <span class="ai-pill">Pan India — Online SCN Replies &amp; Appeals</span>
+            <span class="ai-pill gold">Gurgaon &amp; Bangalore — Physical Hearings at GST Offices</span>
+          </div>
+        </div>
+      </div>
+      <div class="svc-grid">
+        <div class="sc"><div class="sc-head"><div class="sc-ico">📝</div><span class="sc-badge a">Assisted</span></div><div class="sc-name">GST Registration</div><div class="sc-desc">End-to-end GST registration — business classification, GSTN application, Aadhaar authentication, document upload, ARN tracking, and GSTIN follow-up. Mandatory if annual turnover exceeds ₹40L (goods) / ₹20L (services). Also covers voluntary registration, casual taxable person registration, and multi-state GSTIN for inter-state suppliers.</div><div class="sc-time">10–30 working days (7–10 days for clean applicants; up to 30 if physical verification ordered)</div><div class="sc-docs"><strong>Documents</strong>PAN, Aadhaar, photo, address proof of business place (bill + rent agreement + owner NOC), bank proof, entity documents for companies/LLPs</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">🗓️</div><span class="sc-badge a">Assisted</span></div><div class="sc-name">GST Return Filing (GSTR-1, 3B, IFF)</div><div class="sc-desc">Regular monthly and quarterly GST returns: GSTR-1 (outward supplies, invoice-wise), GSTR-3B (summary return with ITC claim and tax payment), and IFF filings under QRMP scheme. Includes GSTR-2B reconciliation to ensure ITC is correctly claimed, HSN summary compilation, and late fee monitoring. Covering all-India GSTINs.</div><div class="sc-time">2–4 working days after sales/purchase data received (filed before due date)</div><div class="sc-docs"><strong>Documents</strong>Invoice-wise sales register, purchase register, GSTR-2B, bank statement for tax payment confirmation, HSN codes for products/services</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">📅</div><span class="sc-badge a">Assisted</span></div><div class="sc-name">GST Annual Return (GSTR-9) &amp; GSTR-9C</div><div class="sc-desc">GSTR-9 annual return (mandatory for businesses with turnover above ₹2 crore) summarising the full year's outward and inward supplies. GSTR-9C is the reconciliation statement between GSTR-9 and audited financial statements — requires CA certification and is mandatory for businesses with turnover above ₹5 crore.</div><div class="sc-time">20–30 working days for GSTR-9; 25–35 days for GSTR-9C after audited accounts available</div><div class="sc-docs"><strong>Documents</strong>All 12 months GSTR-1/3B, GSTR-2B, audited P&amp;L and balance sheet, ITC working, trial balance</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">✈️</div><span class="sc-badge g">Export Services</span></div><div class="sc-name">LUT Filing for Exporters</div><div class="sc-desc">Letter of Undertaking (LUT) filing on the GST portal for registered exporters who wish to export goods or services without payment of IGST. LUT allows zero-rated supply without upfront tax payment, improving cash flow significantly. Annual renewal required. Exporters with fraudulent export history or tax demand are ineligible.</div><div class="sc-time">2–4 working days</div><div class="sc-docs"><strong>Documents</strong>GSTIN, PAN, authorised signatory details, previous LUT reference number (for renewal), DSC or Aadhaar OTP</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">💰</div><span class="sc-badge g">Export Services</span></div><div class="sc-name">GST Refund for Exporters</div><div class="sc-desc">GST refund processing for exporters: (1) IGST refund route — where IGST was paid on exports and refund is auto-processed via Shipping Bill &amp; ICEGATE linkage with GSTN; (2) ITC refund route — where exports were made under LUT and accumulated ITC is claimed via RFD-01 on the GST portal. Includes error resolution, ITC reconciliation, and ICEGATE-GSTN mismatch fixes.</div><div class="sc-time">15–45 working days depending on route and portal status</div><div class="sc-docs"><strong>Documents</strong>GSTR-1 (Table 6A), GSTR-3B, Shipping Bills, IEC, bank realisation certificates (BRC/eBRC), ICEGATE login details for IGST refund tracking</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">🔄</div><span class="sc-badge a">Assisted</span></div><div class="sc-name">GST Amendments &amp; Cancellation</div><div class="sc-desc">All GST registration amendments: change of principal place of business, additional place of business, change of authorised signatory, addition/removal of directors/partners, change in bank account, change in business activity, and voluntary or compulsory cancellation of GSTIN. Includes revocation of cancelled registrations.</div><div class="sc-time">10–20 working days depending on amendment type</div><div class="sc-docs"><strong>Documents</strong>Existing GSTIN, proof of the change (new address/partner/bank), board resolution or NOC where applicable</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">⚠️</div><span class="sc-badge c">CA Required</span></div><div class="sc-name">GST Show Cause Notice &amp; SCN Reply</div><div class="sc-desc">Preparation and submission of responses to all types of GST notices: Show Cause Notices (SCN) under Section 73 (non-fraud) and Section 74 (fraud/suppression), scrutiny of returns under Section 61, DRC-01A pre-SCN notices, DRC-07 demand orders, and penalty matters. Includes legal analysis, supporting document compilation, and settlement strategy.</div><div class="sc-time">7–18 working days from notice review</div><div class="sc-docs"><strong>Documents</strong>Copy of SCN / DRC-01, all GST returns for period in question, books of accounts, invoices under dispute, previous department correspondence</div><div class="sc-rep phy">🌐 Online Pan India &nbsp;|&nbsp; 📍 Physical: Bangalore &amp; Gurgaon</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">🔍</div><span class="sc-badge c">CA Required</span></div><div class="sc-name">GST Departmental Audit (Sec 65 &amp; 66)</div><div class="sc-desc">Professional support during GST departmental audits initiated under Section 65 (by CGST/SGST officers) and Section 66 (special audit by nominated CA/CMA). Services include pre-audit preparation, strategic document organisation, reconciliation preparation, ITC review, representing at audit proceedings, responding to queries raised by audit officers, and managing post-audit SCN if issued.</div><div class="sc-time">Ongoing — audit duration 3–9 months from commencement</div><div class="sc-docs"><strong>Documents</strong>All GST returns for audit period, books of accounts, invoice register, ITC working, bank statements, fixed asset register, inter-company transaction details</div><div class="sc-rep phy">🌐 Online Pan India &nbsp;|&nbsp; 📍 Physical: Bangalore &amp; Gurgaon</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">⚖️</div><span class="sc-badge c">CA Required</span></div><div class="sc-name">GST Appeal — First Appeal &amp; Tribunal</div><div class="sc-desc">Representation before the GST First Appellate Authority (Commissioner Appeals) against orders under Section 73/74, and before the GST Appellate Tribunal (GSTAT) — operational since September 2025. Includes drafting grounds of appeal, filing APL-01, preparing written submissions and case briefs. High Court and Supreme Court matters through associated advocates.</div><div class="sc-time">Ongoing — hearing dates set by authority</div><div class="sc-docs"><strong>Documents</strong>Original order, SCN, all returns for period, books of accounts, previous correspondence, CA authorisation</div><div class="sc-rep phy">🌐 Online Pan India &nbsp;|&nbsp; 📍 Physical: Bangalore &amp; Gurgaon</div></div>
+      </div>
+    </div>
+
+    <!-- ─────── MCA ─────── -->
+    <div id="mca" class="apanel">
+      <div class="area-intro">
+        <div class="ai-icon">🏛️</div>
+        <div>
+          <div class="ai-title">MCA &amp; Corporate — Incorporation, Compliance &amp; Audit</div>
+          <div class="ai-desc">Complete corporate services from company incorporation through ongoing MCA annual compliance, statutory audit, and accounts preparation. Covers Private Limited Company, LLP, OPC, and Section 8 companies. All MCA filings processed pan India through the V3 portal. MSME / Udyam registration included.</div>
+          <div class="ai-pills">
+            <span class="ai-pill">Pan India — All MCA Filings</span>
+            <span class="ai-pill gold">CA Required — Statutory Audit, Audit Report</span>
+          </div>
+        </div>
+      </div>
+      <div class="svc-grid">
+        <div class="sc"><div class="sc-head"><div class="sc-ico">🏛️</div><span class="sc-badge a">Assisted</span></div><div class="sc-name">Company / LLP / OPC Registration</div><div class="sc-desc">Incorporation via SPICe+ integrated form on MCA V3 portal. Covers DSC procurement, DIN allotment, company name reservation (RUN / SPICe+), MoA and AoA drafting, and simultaneous issuance of PAN, TAN, and GSTIN. For LLP: LLP agreement drafting and registration. Certificate of Incorporation with CIN issued by MCA.</div><div class="sc-time">20–35 working days (DSC 3–5 days + name approval 4–7 days + MCA processing 12–20 days)</div><div class="sc-docs"><strong>Documents</strong>PAN &amp; Aadhaar of all directors/partners, passport photo, address proof of directors (latest utility bill), registered office proof (bill + rent agreement + owner NOC), board/partner consent</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">📆</div><span class="sc-badge a">Assisted</span></div><div class="sc-name">MCA Annual Filings — AOC-4, MGT-7, ADT-1</div><div class="sc-desc">All mandatory annual filings for Private Limited Companies: AOC-4 (financial statements, due 30 days from AGM), MGT-7/7A (annual return, due 60 days from AGM), ADT-1 (auditor appointment, due 15 days from AGM). Also INC-20A (commencement of business — one-time for newly incorporated companies). Late filing penalty: ₹100/day per form — no cap.</div><div class="sc-time">10–18 working days from document receipt</div><div class="sc-docs"><strong>Documents</strong>Audited financial statements, Board's Report, register of members, shareholder details, DIR-8 declarations from directors</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">👤</div><span class="sc-badge a">Assisted</span></div><div class="sc-name">Director KYC / DIN &amp; Company Amendments</div><div class="sc-desc">Annual DIR-3 KYC filing for all DIN holders (mandatory by 30 September each year). New DIN allotment via DIR-3 or SPICe+. Company amendments: INC-22 (registered office change), DIR-12 (director appointment/resignation), SH-7 (capital alteration), PAS-3 (share allotment), INC-24 (name change), MGT-14 (special resolutions). Strike-off STK-2 for inactive companies.</div><div class="sc-time">2–5 days for DIR-3 KYC; 12–22 days for amendments</div><div class="sc-docs"><strong>Documents</strong>PAN, Aadhaar, photo, board/shareholders resolution for amendment, documentary evidence of change</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">🏭</div><span class="sc-badge a">Assisted</span></div><div class="sc-name">MSME / Udyam Registration</div><div class="sc-desc">Registration on the Udyam portal for Micro, Small, and Medium Enterprises. Lifetime registration — no renewal required (but annual updation on Udyam portal). Benefits include priority sector lending, CGTSME credit guarantee, MSME government tender preference, 45-day payment protection under Section 43B(h) of IT Act, and reduced Trademark fee. Covers proprietorships, partnerships, LLPs, and companies.</div><div class="sc-time">1–4 working days (usually same day)</div><div class="sc-docs"><strong>Documents</strong>Aadhaar linked with mobile, PAN, GSTIN if registered, bank account details, NIC code for main business activity</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">📒</div><span class="sc-badge c">CA Required</span></div><div class="sc-name">Statutory Audit — Companies Act 2013</div><div class="sc-desc">Mandatory annual audit of financial statements for all companies incorporated under the Companies Act, 2013 — regardless of turnover. Conducted by an independent CA under Section 139. Includes audit of books of accounts, verification of financial statements, CARO 2020 report, internal financial controls review, and signing of the auditor's report required for AOC-4 filing with MCA.</div><div class="sc-time">25–50 working days after books closure</div><div class="sc-docs"><strong>Documents</strong>Full books of accounts, all bank statements, fixed asset register, stock statements, loan schedules, invoices for testing, previous year audit report</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">📊</div><span class="sc-badge c">CA Required</span></div><div class="sc-name">Audit Report, Financials &amp; Assurance</div><div class="sc-desc">Preparation of complete audited financial statements (P&amp;L, Balance Sheet, Cash Flow Statement, Notes to Accounts) in the prescribed format under Schedule III of Companies Act. Includes Internal Audit services, limited review engagements, compilation of financial statements for sole proprietors and partnerships, and various CA certification services (net worth certificate, turnover certificate, form 15CB for foreign remittances).</div><div class="sc-time">25–45 working days after complete data received</div><div class="sc-docs"><strong>Documents</strong>Trial balance, bank statements, all expense invoices, asset details, loan schedules, stock records, prior year financials</div><div class="sc-rep pan">🌐 Pan India</div></div>
+      </div>
+    </div>
+
+    <!-- ─────── EXPORT, AUDIT & OTHER ─────── -->
+    <div id="export" class="apanel">
+      <div class="area-intro">
+        <div class="ai-icon">🌐</div>
+        <div>
+          <div class="ai-title">Export, Import &amp; Local Registrations</div>
+          <div class="ai-desc">Services for businesses engaged in or planning international trade: IEC Code registration with DGFT, ICEGATE registration for customs clearance, LUT for zero-rated exports, and GST refund processing. Also covers local registrations for Bangalore-based businesses (BBMP Trade Licence, FSSAI, Shop Act, Karnataka PT). All export/import registrations handled pan India.</div>
+          <div class="ai-pills">
+            <span class="ai-pill">Pan India — IEC, ICEGATE, LUT, GST Refund</span>
+            <span class="ai-pill gold">Bangalore Only — BBMP, FSSAI, Karnataka Shop Act, PT</span>
+          </div>
+        </div>
+      </div>
+      <div class="svc-grid">
+        <div class="sc"><div class="sc-head"><div class="sc-ico">🛂</div><span class="sc-badge g">Export/Import</span></div><div class="sc-name">IEC Code Registration (DGFT)</div><div class="sc-desc">Importer-Exporter Code (IEC) registration with the Directorate General of Foreign Trade (DGFT) — mandatory for any business importing or exporting goods or services from India. Since 2017, IEC is linked to the entity's PAN and is a one-time registration. Must be updated annually (April–June) on the DGFT portal. Without a valid IEC, no shipment clears Indian Customs.</div><div class="sc-time">2–5 working days</div><div class="sc-docs"><strong>Documents</strong>PAN, Aadhaar, bank account details (cancelled cheque), business address proof, entity documents (for companies/LLPs), DSC or Aadhaar OTP for authentication</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">🖥️</div><span class="sc-badge g">Export/Import</span></div><div class="sc-name">ICEGATE Registration</div><div class="sc-desc">Registration on the Indian Customs Electronic Gateway (ICEGATE) — the national portal for electronic filing of Shipping Bills (exports) and Bills of Entry (imports). Required for all importers and exporters to file customs documents, pay customs duty online, and claim IGST refunds. Requires valid IEC, GSTIN, and DSC. ICEGATE also enables e-Sanchit for supporting document filing and IGST refund tracking.</div><div class="sc-time">5–10 working days after prerequisites (IEC, DSC, GSTIN) are in place</div><div class="sc-docs"><strong>Documents</strong>Valid IEC, GSTIN, Digital Signature Certificate (DSC), active bank account linked to IEC, registered email and mobile on DGFT / GSTN</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">✈️</div><span class="sc-badge g">Export/Import</span></div><div class="sc-name">LUT Filing for Zero-Rated Exports</div><div class="sc-desc">Annual Letter of Undertaking (LUT) filing on the GST portal under Rule 96A for exporters who want to export goods and services without paying IGST upfront. LUT avoids the cash flow impact of paying IGST on exports and then claiming a refund. Valid for the entire financial year and must be renewed annually before the first export of each year. Exporters under investigation or with confirmed tax demands are ineligible.</div><div class="sc-time">2–4 working days</div><div class="sc-docs"><strong>Documents</strong>GSTIN, PAN, authorised signatory's Aadhaar (for DSC / OTP signing), previous LUT number for renewal, statement that no pending tax demand exists</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">💰</div><span class="sc-badge g">Export/Import</span></div><div class="sc-name">GST Refund for Exporters (IGST &amp; ITC)</div><div class="sc-desc">Two refund routes: (1) IGST Refund — auto-processed by Customs / ICEGATE when shipping bills and GSTR-1 data match; we handle mismatch resolution (SB001, SB105 errors), IEC suspension, and PFMS bank validation. (2) ITC Refund (RFD-01) — for exports under LUT where accumulated ITC is claimed; includes RFD-01 filing, GSTR-2B reconciliation, and officer query responses.</div><div class="sc-time">15–45 working days depending on route and portal status</div><div class="sc-docs"><strong>Documents</strong>Shipping Bills, GSTR-1 (Table 6A), GSTR-3B, IEC, e-BRC from AD Bank, ICEGATE login, ITC working for RFD-01 route</div><div class="sc-rep pan">🌐 Pan India</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">🏪</div><span class="sc-badge a">Bangalore Only</span></div><div class="sc-name">BBMP Trade Licence (Bangalore)</div><div class="sc-desc">Bruhat Bengaluru Mahanagara Palike (BBMP) trade licence for all commercial establishments in Bangalore — shops, offices, restaurants, salons, warehouses, and service businesses. Covers new registration, annual renewal, and amendment. Physical inspection by BBMP ward officer required before issuance. Timeline is ward-dependent.</div><div class="sc-time">25–50 working days (ward office and inspection scheduling variable)</div><div class="sc-docs"><strong>Documents</strong>Aadhaar, PAN, rental agreement, property tax receipt, entity documents, premises photograph, NOC from owner</div><div class="sc-rep phy">📍 Bangalore Only</div></div>
+
+        <div class="sc"><div class="sc-head"><div class="sc-ico">🍽️</div><span class="sc-badge a">Bangalore / Pan India</span></div><div class="sc-name">FSSAI Registration / Licence &amp; Karnataka Shop Act</div><div class="sc-desc">FSSAI: Basic registration (turnover below ₹12L), State Licence (₹12L–₹20Cr), and Central Licence (₹20Cr+, multi-state, importers) for food businesses. Mandatory for all restaurants, cloud kitchens, caterers, and food manufacturers. Karnataka Shops &amp; Establishments Act registration and Professional Tax employer registration for Bangalore businesses. Pan India FSSAI central licences also handled.</div><div class="sc-time">FSSAI: 20–40 days (state); Shop Act: 10–20 days; PT registration: 10–15 days</div><div class="sc-docs"><strong>Documents</strong>Aadhaar, PAN, business address proof, entity documents, food safety plan (FSSAI), employee list (Shop Act / PT)</div><div class="sc-rep phy">📍 Karnataka / Bangalore</div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TIERS
+══════════════════════════════════════ -->
+<section id="tiers">
+  <div class="w">
+    <div class="ey up"><div class="ey-t">Service Tiers</div></div>
+    <h2 class="sh up">The Work Decides<br><em>Who Handles It</em></h2>
+    <p class="ss up">Two transparent tiers. Most filings are handled by our qualified compliance professionals at a standard fee. A CA steps in only when the law specifically requires it — keeping your costs fair.</p>
+    <div class="tiers-grid">
+      <div class="tc up">
+        <div class="tc-top b"></div>
+        <div class="tc-head">
+          <div class="tc-badge b">⚡ Standard</div>
+          <div class="tc-name">Expert-Assisted Filing</div>
+          <div class="tc-desc">Handled by our trained compliance professionals. Covers the vast majority of registrations, returns, and routine compliance work — at a transparent, fixed fee.</div>
+        </div>
+        <div class="tc-body">
+          <ul class="tc-ul">
+            <li><div class="ck b">✓</div>Domain-trained compliance professionals, not generalists</li>
+            <li><div class="ck b">✓</div>Specific document checklist for your exact service</li>
+            <li><div class="ck b">✓</div>Your file reviewed before submission — errors caught first</li>
+            <li><div class="ck b">✓</div>WhatsApp updates at every stage</li>
+            <li><div class="ck b">✓</div>All acknowledgements &amp; certificates shared digitally</li>
+            <li><div class="ck b">✓</div>Upcoming deadline reminders included</li>
+            <li><div class="ck b">✓</div>Fixed, transparent pricing — confirmed before work begins</li>
+          </ul>
+          <div class="tc-suits">
+            <div class="tc-suits-t">Suitable For</div>
+            <div class="tags">
+              <span class="tag">ITR Filing</span><span class="tag">TDS Returns</span>
+              <span class="tag">GST Registration</span><span class="tag">GST Returns</span>
+              <span class="tag">LUT Filing</span><span class="tag">GST Refund</span>
+              <span class="tag">IEC Code</span><span class="tag">ICEGATE</span>
+              <span class="tag">Company Registration</span><span class="tag">MCA Filings</span>
+              <span class="tag">Director KYC</span><span class="tag">MSME / Udyam</span>
+              <span class="tag">BBMP Licence</span><span class="tag">FSSAI</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn-tc b">Get Started →</a>
+        </div>
+      </div>
+
+      <div class="tc up">
+        <div class="tc-top g"></div>
+        <div class="tc-head">
+          <div class="tc-badge g">🎓 Premium</div>
+          <div class="tc-name">CA-Reviewed &amp; Signed</div>
+          <div class="tc-desc">A named, ICAI-registered Chartered Accountant is assigned to your file. Required for work where the law mandates CA credentials, certification, or formal representation.</div>
+        </div>
+        <div class="tc-body">
+          <ul class="tc-ul">
+            <li><div class="ck g">✓</div>Named, ICAI-registered CA assigned to your case</li>
+            <li><div class="ck g">✓</div>CA reviews, certifies, and signs all required documents</li>
+            <li><div class="ck g">✓</div>CA represents you at departmental hearings and tribunals</li>
+            <li><div class="ck g">✓</div>Strategic professional advisory included</li>
+            <li><div class="ck g">✓</div>Formal engagement letter — complete documentation trail</li>
+            <li><div class="ck g">✓</div>Priority handling — treated with urgency</li>
+            <li><div class="ck g">✓</div>Fee confirmed upfront after CA reviews your case</li>
+          </ul>
+          <div class="tc-suits">
+            <div class="tc-suits-t">Required For</div>
+            <div class="tags">
+              <span class="tag">Tax Audit Sec 44AB</span><span class="tag">IT Appeal / ITAT</span>
+              <span class="tag">Statutory Audit</span><span class="tag">Audit Report</span>
+              <span class="tag">GSTR-9C</span><span class="tag">GST SCN / Litigation</span>
+              <span class="tag">GST Dept Audit</span><span class="tag">GST Appeal / Tribunal</span>
+              <span class="tag">Complex Assessments</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn-tc g">Speak with a CA →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     GEOGRAPHY / COVERAGE
+══════════════════════════════════════ -->
+<section id="geo">
+  <div class="w">
+    <div class="ey up"><div class="ey-t">Our Coverage</div></div>
+    <h2 class="sh up">Where &amp; How<br><em>We Serve You</em></h2>
+    <p class="ss up">Filing and online representations across India. Physical presence at departmental offices and tribunals in two cities.</p>
+    <div class="geo-grid">
+      <div class="geo-card up">
+        <div class="geo-icon">🌐</div>
+        <div class="geo-name">Pan India</div>
+        <div class="geo-sub">All States &amp; UTs</div>
+        <div class="geo-tag full">✓ Full Coverage</div>
+        <div class="geo-rows">
+          <div class="geo-row">All Income Tax filings and online e-proceedings (portal-based)</div>
+          <div class="geo-row">All GST registrations and return filings (GSTN portal)</div>
+          <div class="geo-row">All MCA filings (V3 portal)</div>
+          <div class="geo-row">IEC / DGFT, ICEGATE, LUT, GST Refunds</div>
+          <div class="geo-row">Online SCN replies, appeal filings (GST and IT)</div>
+          <div class="geo-row">MSME / Udyam registration, FSSAI Central Licence</div>
+        </div>
+      </div>
+      <div class="geo-card up">
+        <div class="geo-icon">📍</div>
+        <div class="geo-name">Bangalore</div>
+        <div class="geo-sub">Karnataka · ROC Bangalore</div>
+        <div class="geo-tag phy">⚖️ Physical Hearings + Full Filing</div>
+        <div class="geo-rows">
+          <div class="geo-row">Physical representation at CGST &amp; SGST offices (departmental audits, hearings)</div>
+          <div class="geo-row">Physical representation at CIT(A) and ITAT Bangalore bench</div>
+          <div class="geo-row">GST Appellate Authority &amp; GSTAT Bangalore representation</div>
+          <div class="geo-row">BBMP Trade Licence — all wards</div>
+          <div class="geo-row">Karnataka Shop Act, Karnataka Professional Tax</div>
+          <div class="geo-row">FSSAI State Licence for Karnataka</div>
+        </div>
+        <div class="geo-note">ROC Bangalore jurisdiction for all Karnataka-incorporated companies and LLPs.</div>
+      </div>
+      <div class="geo-card up">
+        <div class="geo-icon">📍</div>
+        <div class="geo-name">Gurgaon</div>
+        <div class="geo-sub">Haryana · NCR · ROC Delhi</div>
+        <div class="geo-tag phy">⚖️ Physical Hearings + Full Filing</div>
+        <div class="geo-rows">
+          <div class="geo-row">Physical representation at CGST &amp; SGST offices (departmental audits, hearings)</div>
+          <div class="geo-row">Physical representation at CIT(A) and ITAT Delhi bench</div>
+          <div class="geo-row">GST Appellate Authority &amp; GSTAT Delhi / Gurgaon representation</div>
+          <div class="geo-row">All Income Tax, GST, MCA central filings</div>
+          <div class="geo-row">ROC Delhi filings (Haryana-incorporated companies)</div>
+        </div>
+        <div class="geo-note">No local authority (MCG trade licence) work handled from Gurgaon. Only central and state tax filings.</div>
+      </div>
+
+      <div class="geo-card wide up">
+        <div class="geo-wide-inner">
+          <div class="geo-wide-left">
+            <div class="geo-wide-title">All Central Government Filings — Anywhere in India</div>
+            <div class="geo-wide-sub">These services are portal-based and fully location-independent. We serve clients from any city or state for these:</div>
+          </div>
+          <div class="geo-wide-services">
+            <span class="gws">Income Tax Return</span>
+            <span class="gws">TDS Returns</span>
+            <span class="gws">Tax Audit (44AB)</span>
+            <span class="gws">IT Appeals (Online)</span>
+            <span class="gws">GST Registration</span>
+            <span class="gws">GST Returns</span>
+            <span class="gws">GST Refunds</span>
+            <span class="gws">LUT Filing</span>
+            <span class="gws">IEC Code (DGFT)</span>
+            <span class="gws">ICEGATE Registration</span>
+            <span class="gws">MCA / Company</span>
+            <span class="gws">Statutory Audit</span>
+            <span class="gws">MSME / Udyam</span>
+            <span class="gws">GST SCN Reply (Online)</span>
+            <span class="gws">FSSAI Central Licence</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     WHY US
+══════════════════════════════════════ -->
+<section id="why">
+  <div class="w">
+    <div class="ey up"><div class="ey-t">Why FilingsForU</div></div>
+    <h2 class="sh up">Every File Gets the<br><em>Attention It Deserves</em></h2>
+    <div class="why-grid up">
+      <div class="wc"><div class="wc-ico">📚</div><div class="wc-t">Specialised, Not Generalised</div><div class="wc-d">Our team is trained specifically in Income Tax, GST, MCA, and export compliance — not generalists handling everything. Each professional focuses on their domain and handles it every day. This depth is what separates us from portals that push forms without understanding your specific situation.</div><div class="wc-tag">Domain specialists</div></div>
+      <div class="wc"><div class="wc-ico">🎓</div><div class="wc-t">CA When the Law Demands It</div><div class="wc-d">For tax audits, statutory audits, GST departmental audits, IT and GST appeals, and GSTR-9C certification, you get a named, ICAI-registered Chartered Accountant. Not a junior, not a subcontractor you've never met. A CA who is accountable for your file and communicates with you directly throughout the engagement.</div><div class="wc-tag">ICAI-registered CA network</div></div>
+      <div class="wc"><div class="wc-ico">🔍</div><div class="wc-t">Review Before Every Submission</div><div class="wc-d">Every filing, every notice reply, every return is reviewed internally before it goes to the portal. We catch data inconsistencies, ITC mismatches, schedule errors, and calculation issues before they create downstream problems. This internal review step is what prevents most client notices and scrutiny situations.</div><div class="wc-tag">Error-free policy</div></div>
+      <div class="wc"><div class="wc-ico">⚖️</div><div class="wc-t">Litigation-Capable Team</div><div class="wc-d">We don't just file returns — we handle the full lifecycle when things get adversarial. SCN replies, departmental audits, CIT(A) appeals, ITAT hearings, GSTAT representation — our CA team is equipped and experienced for litigation across both Income Tax and GST. Physical hearings in Bangalore and Gurgaon; online nationwide.</div><div class="wc-tag">Full litigation support</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TIMELINES
+══════════════════════════════════════ -->
+<section id="timeline">
+  <div class="w">
+    <div class="ey up"><div class="ey-t">Realistic Timelines</div></div>
+    <h2 class="sh up">What to Expect — <em>Honest Estimates</em></h2>
+    <p class="ss up">Working-day estimates from receipt of complete and correct documents. Government portal processing, officer schedules, physical inspections, and court dates are outside our control.</p>
+    <div class="tl-intro up">All timelines run from the date <strong>complete, correct documents</strong> are received. Incomplete documents, portal downtime, officer queries, or inspection scheduling extend timelines. We track and follow up proactively at every stage.</div>
+    <div class="tl-grid up">
+      <div class="tl-c"><div class="tl-ico">📋</div><div class="tl-svc">ITR — Salaried</div><div class="tl-time">3–5 days</div><div class="tl-note">After Form-16, 26AS, investment proofs received</div><span class="tl-flag g">Fast</span></div>
+      <div class="tl-c"><div class="tl-ico">🏢</div><div class="tl-svc">ITR — Business</div><div class="tl-time">5–8 days</div><div class="tl-note">After P&amp;L, bank statements, GST returns received</div><span class="tl-flag g">Moderate</span></div>
+      <div class="tl-c"><div class="tl-ico">📊</div><div class="tl-svc">TDS Return</div><div class="tl-time">4–6 days</div><div class="tl-note">After challan and deductee data received</div><span class="tl-flag g">Moderate</span></div>
+      <div class="tl-c"><div class="tl-ico">📝</div><div class="tl-svc">GST Registration</div><div class="tl-time">10–30 days</div><div class="tl-note">7–10 days normally; up to 30 if physical verification ordered</div><span class="tl-flag a">Variable</span></div>
+      <div class="tl-c"><div class="tl-ico">🗓️</div><div class="tl-svc">GST Return Filing</div><div class="tl-time">2–4 days</div><div class="tl-note">After sales/purchase data received</div><span class="tl-flag g">Fast</span></div>
+      <div class="tl-c"><div class="tl-ico">✈️</div><div class="tl-svc">LUT Filing</div><div class="tl-time">2–4 days</div><div class="tl-note">After GSTIN and signatory details received</div><span class="tl-flag g">Fast</span></div>
+      <div class="tl-c"><div class="tl-ico">💰</div><div class="tl-svc">GST Refund (IGST)</div><div class="tl-time">15–45 days</div><div class="tl-note">Depends on ICEGATE-GSTN linkage status and error resolution</div><span class="tl-flag a">Variable</span></div>
+      <div class="tl-c"><div class="tl-ico">🛂</div><div class="tl-svc">IEC Code (DGFT)</div><div class="tl-time">2–5 days</div><div class="tl-note">Usually 1–2 days for clean PAN-Aadhaar cases</div><span class="tl-flag g">Fast</span></div>
+      <div class="tl-c"><div class="tl-ico">🖥️</div><div class="tl-svc">ICEGATE Registration</div><div class="tl-time">5–10 days</div><div class="tl-note">After IEC, DSC, and GSTIN are confirmed</div><span class="tl-flag g">Moderate</span></div>
+      <div class="tl-c"><div class="tl-ico">🏛️</div><div class="tl-svc">Company Registration</div><div class="tl-time">20–35 days</div><div class="tl-note">DSC + name approval + SPICe+ MCA processing</div><span class="tl-flag a">Multi-step</span></div>
+      <div class="tl-c"><div class="tl-ico">📆</div><div class="tl-svc">MCA Annual Filings</div><div class="tl-time">10–18 days</div><div class="tl-note">After audited financials and board resolution received</div><span class="tl-flag g">Moderate</span></div>
+      <div class="tl-c"><div class="tl-ico">🏭</div><div class="tl-svc">MSME / Udyam</div><div class="tl-time">1–4 days</div><div class="tl-note">Usually same day for clean cases</div><span class="tl-flag g">Very Fast</span></div>
+      <div class="tl-c"><div class="tl-ico">📒</div><div class="tl-svc">Statutory Audit</div><div class="tl-time">25–50 days</div><div class="tl-note">After books closure; CA-driven process</div><span class="tl-flag a">CA-Required</span></div>
+      <div class="tl-c"><div class="tl-ico">🧮</div><div class="tl-svc">Tax Audit (44AB)</div><div class="tl-time">15–25 days</div><div class="tl-note">After complete books and records received by CA</div><span class="tl-flag a">CA-Required</span></div>
+      <div class="tl-c"><div class="tl-ico">🏪</div><div class="tl-svc">BBMP Trade Licence</div><div class="tl-time">25–50 days</div><div class="tl-note">Ward office and physical inspection required</div><span class="tl-flag r">Inspection Req</span></div>
+      <div class="tl-c"><div class="tl-ico">🔍</div><div class="tl-svc">GST Dept Audit</div><div class="tl-time">3–9 months</div><div class="tl-note">Duration set by GST dept — 3 months base, 6 month extension possible</div><span class="tl-flag r">Authority-Driven</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FAQs
+══════════════════════════════════════ -->
+<section id="faq">
+  <div class="w">
+    <div class="ey up"><div class="ey-t">Frequently Asked Questions</div></div>
+    <h2 class="sh up">Answers That Actually<br><em>Help You Decide</em></h2>
+    <p class="ss up">Detailed answers to the questions we get asked every day. Still need clarity? Our team is a WhatsApp message away.</p>
+
+    <div class="faq-lay">
+      <div class="faq-side up">
+        <div class="faq-side-title">Browse by Topic</div>
+        <div class="faq-side-sub">Pick a category. Every answer here is based on a real client query.</div>
+        <div class="faq-cats">
+          <button class="fcat on" onclick="showFaq('g',this)"><span class="fcat-ico">💬</span>General</button>
+          <button class="fcat" onclick="showFaq('it',this)"><span class="fcat-ico">📊</span>Income Tax</button>
+          <button class="fcat" onclick="showFaq('gst',this)"><span class="fcat-ico">🧾</span>GST</button>
+          <button class="fcat" onclick="showFaq('lit',this)"><span class="fcat-ico">⚖️</span>Litigation &amp; Audit</button>
+          <button class="fcat" onclick="showFaq('exp',this)"><span class="fcat-ico">🌐</span>Export &amp; IEC</button>
+          <button class="fcat" onclick="showFaq('mca',this)"><span class="fcat-ico">🏛️</span>MCA &amp; Audit</button>
+        </div>
+        <div class="faq-wa">
+          <div class="faq-wa-t">Still have a question?</div>
+          <div class="faq-wa-s">WhatsApp us — we respond within 2–3 hours on business days. No charge for initial queries.</div>
+          <a href="#contact" class="btn-wa">💬 WhatsApp Us</a>
+        </div>
+      </div>
+
+      <div class="up">
+
+        <!-- GENERAL -->
+        <div id="faq-g" class="fpanel on">
+          <div class="faq-list">
+            <div class="fi open"><div class="fi-q" onclick="fi(this)">Do I always need a CA? What's the difference between your two tiers?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">No — the majority of Income Tax, GST, MCA, and export registrations do not legally require a Chartered Accountant. Our trained compliance professionals handle all standard filings efficiently and accurately.<br><br>A CA is legally required — and we assign one — only when the statute specifically mandates it: tax audit under Section 44AB, statutory company audit, GST departmental audit representation, GSTR-9C certification, IT and GST appeals, and related formal proceedings.<br><br>When you contact us, we assess your requirement immediately and tell you which tier applies — with the fee for each — before any work begins.<div class="fi-tip">💡 This keeps your costs fair. You pay for professional expertise only where the work genuinely demands it.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">How do I get started? What happens after I reach out?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">Fill the form on this page or WhatsApp us directly. Tell us your requirement and your city. Within 2–3 hours (Mon–Sat, 9 AM – 7 PM IST), our team responds with:<ul><li>Which tier applies (assisted or CA-required)</li><li>The specific document checklist for your exact service</li><li>Realistic timeline from document receipt to completion</li><li>Transparent fee — our professional fee and government fees quoted separately</li></ul>No payment collected until you confirm you want to proceed. The initial consultation is completely free.</div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">Do I need to visit your office? Can everything be done online?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">For all central government filings — Income Tax, GST, MCA, IEC, ICEGATE, MSME — everything is entirely digital. You share documents via WhatsApp or email, we prepare the filing, share it for your review, and file. All acknowledgements come back to you on WhatsApp.<br><br>Physical visits are only relevant for litigation hearings (at GST offices or ITAT/CIT(A) premises in Bangalore or Gurgaon) and for BBMP trade licence (which requires a municipal officer to inspect your Bangalore premises). For all other services, no physical visit is needed from you.</div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">Are fees transparent? How are they structured?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">Yes — completely transparent, always quoted before work begins. Our fee structure has two parts:<br><br><strong>Professional fee:</strong> Fixed charge for the service. Confirmed upfront, does not change unless scope changes. For CA-required work, the CA reviews your case first and confirms a fee before engagement.<br><br><strong>Government / portal fee:</strong> MCA portal fees, GSTN fees, stamp duty, government challans — quoted at actuals separately. We never bundle these with our professional fee.<br><br>No surprises. No hidden charges. If scope changes, it's discussed and agreed before we proceed.</div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">You say Pan India for filings — but what about physical hearings for clients outside Bangalore and Gurgaon?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">For all filings and online proceedings — ITR, GST returns, SCN replies, online appeal filings, MCA forms — we serve clients across India regardless of city. These are portal-based and location-independent.<br><br>For matters requiring physical presence at departmental offices or tribunals, we currently represent clients in Bangalore (CGST/SGST Bangalore, CIT(A) Bangalore, ITAT Bangalore bench, GSTAT Bangalore) and Gurgaon (CGST/SGST Gurgaon, CIT(A) Gurgaon, ITAT Delhi bench).<br><br>If you're in another city and require physical hearing representation, please speak to us — we can advise on options through our professional network in those jurisdictions.</div></div></div>
+          </div>
+        </div>
+
+        <!-- INCOME TAX -->
+        <div id="faq-it" class="fpanel">
+          <div class="faq-list">
+            <div class="fi open"><div class="fi-q" onclick="fi(this)">Who must file an Income Tax Return in India?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">ITR filing is mandatory if your gross total income (before deductions) exceeds the basic exemption limit: ₹2.5 lakh (below 60 years), ₹3 lakh (senior citizens 60–79), ₹5 lakh (super senior citizens 80+).<br><br>Filing is also mandatory regardless of income if you:<ul><li>Hold foreign assets or earn foreign income</li><li>Deposited ₹1 crore+ in bank accounts during the year</li><li>Paid electricity bills above ₹1 lakh in the year</li><li>Spent ₹2 lakh+ on foreign travel</li><li>Are a company, firm, or LLP (mandatory regardless of profit/loss)</li><li>Want to claim a tax refund for TDS deducted</li><li>Want to carry forward capital losses to future years</li></ul><div class="fi-tip">💡 Even when not mandatory, filing builds your income history for loan applications, visa processing, and financial credibility.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">Old regime vs new regime — which is better for FY 2024-25 / 2025-26?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">The new tax regime is the default from FY 2023-24. However, you can opt for the old regime at the time of filing. The right choice depends on your specific income and deductions.<br><br><strong>Old regime is usually better if you have:</strong><ul><li>Significant Section 80C investments (₹1.5L) — PF, PPF, ELSS, insurance</li><li>Home loan interest deduction (up to ₹2L under Section 24b)</li><li>HRA exemption (significant for high-rent cities)</li><li>Section 80D health insurance premiums</li></ul><strong>New regime is usually better if you:</strong><ul><li>Have minimal investments or deductions</li><li>Have high income where the lower slab rates benefit you more</li><li>Budget 2025: new regime has ₹4L basic exemption and no tax up to ₹12L under Section 87A rebate</li></ul>We run a comparative calculation for every client — this frequently results in ₹10,000–50,000 in additional tax savings.<div class="fi-tip">💡 Never choose a regime based on what your colleague chose — it entirely depends on your deduction profile.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">I received an Income Tax notice. What should I do immediately?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">First — do not panic. Most IT notices are routine. What matters is responding on time with the right documents. Here are the most common types:<br><br><strong>143(1) Intimation:</strong> Automated CPC processing result. Can be a refund, nil demand, or demand for a mismatch. Usually resolvable with a rectification or reply.<br><br><strong>139(9) Defective Return:</strong> A technical deficiency in your return. Must be corrected within 15 days or the return is treated as non-filed.<br><br><strong>148A / Reassessment Notice:</strong> AO believes income has escaped assessment. Requires a carefully prepared, legally sound response — typically CA-involved work.<br><br><strong>245 Set-off Notice:</strong> Your refund is being adjusted against a previous demand. You can accept or object with evidence.<br><br><strong>Practical step:</strong> Share the notice with us on WhatsApp immediately. We tell you the type, severity, and recommended action on the same day — at no charge for the initial assessment.</div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">When is TDS deduction mandatory for my business?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">Your business must deduct TDS when making payments in these categories:<ul><li><strong>Salaries (Sec 192):</strong> Always, if employee income exceeds the basic exemption limit</li><li><strong>Contractor/subcontractor payments (Sec 194C):</strong> Single payment above ₹30,000 or aggregate above ₹1 lakh in the year</li><li><strong>Professional / technical fees (Sec 194J):</strong> Aggregate payments above ₹30,000 in the year</li><li><strong>Rent (Sec 194I):</strong> Aggregate above ₹2.4 lakh per year</li><li><strong>Commission / brokerage (Sec 194H):</strong> Aggregate above ₹15,000 in the year</li><li><strong>Interest payments (Sec 194A):</strong> Bank interest above ₹10,000 (₹40,000 for specified entities)</li></ul><strong>Consequences of non-compliance:</strong> Interest at 1% p.m. for failure to deduct; 1.5% p.m. for failure to deposit. Plus potential disallowance of the expenditure in your own income tax computation (30% disallowance under Section 40(a)(ia)).<div class="fi-tip">💡 If in doubt about whether a specific payment needs TDS — always ask us first. It costs nothing; getting it wrong costs a lot.</div></div></div></div>
+          </div>
+        </div>
+
+        <!-- GST -->
+        <div id="faq-gst" class="fpanel">
+          <div class="faq-list">
+            <div class="fi open"><div class="fi-q" onclick="fi(this)">Is GST registration mandatory? What are the current thresholds?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">GST registration thresholds (FY 2025-26):<ul><li><strong>Goods suppliers:</strong> Mandatory if aggregate annual turnover exceeds ₹40 lakh (₹20 lakh for special category states)</li><li><strong>Service providers:</strong> Mandatory if aggregate annual turnover exceeds ₹20 lakh (₹10 lakh for special category states)</li></ul>Registration is mandatory regardless of turnover if you:<ul><li>Make inter-state taxable supplies of goods</li><li>Sell through e-commerce platforms (Amazon, Flipkart, Swiggy, Zomato, etc.)</li><li>Are required to pay tax under Reverse Charge Mechanism (RCM)</li><li>Carry on exports or imports of goods or services</li><li>Are a casual taxable person or non-resident taxable person</li></ul><div class="fi-tip">💡 Voluntary registration below the threshold is worthwhile if you have significant B2B clients — it allows you to issue tax invoices and claim ITC on your business purchases.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">What are the monthly GST compliance obligations?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">For regular GST registrants, the monthly compliance calendar is:<br><br><strong>GSTR-1:</strong> Outward supplies detail — invoice-wise, by 11th of following month. Under QRMP scheme (turnover up to ₹5Cr), filed quarterly with optional IFF monthly uploads.<br><br><strong>GSTR-3B:</strong> Summary return with net ITC claim and tax payment. Monthly for all — due 20th, 22nd, or 24th of following month depending on state category.<br><br><strong>GSTR-2B Reconciliation:</strong> Not a filing but critical — reconcile your purchase register with GSTR-2B every month to ensure ITC claimed matches GSTR-2B. Mismatches trigger scrutiny.<br><br><strong>Annual:</strong> GSTR-9 by 31 December for businesses above ₹2Cr; GSTR-9C by same date for businesses above ₹5Cr.<br><br><strong>Penalty for late GSTR filing:</strong> ₹50/day per return (₹20/day for nil return), capped at ₹10,000. Late payment of GST attracts interest at 18% p.a.<div class="fi-tip">💡 We offer monthly compliance packages — returns filed by the 9th of every month, GSTR-2B reconciliation included, deadline alerts proactively sent.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">What is ITC (Input Tax Credit) and what are the conditions to claim it?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">Input Tax Credit (ITC) allows you to offset the GST you pay on purchases against the GST you collect on sales — so you pay only the net difference to the government.<br><br><strong>Conditions to claim ITC:</strong><ul><li>You must hold a valid tax invoice from the supplier</li><li>The supplier must have filed their GSTR-1 and the invoice must appear in your GSTR-2B</li><li>You must have received the goods or services</li><li>You must have filed your own GSTR-3B</li><li>Goods/services must be used for business purposes (not personal consumption)</li><li>ITC on certain categories is blocked — cars (unless for resale/taxi), food, health &amp; fitness services, works contract for personal construction, etc.</li></ul><strong>Most common ITC errors that invite notices:</strong><ul><li>Claiming ITC for invoices not in GSTR-2B (supplier not filed)</li><li>Claiming ITC on blocked credits under Section 17(5)</li><li>Excess ITC claim in wrong month</li></ul><div class="fi-tip">💡 GSTR-2B reconciliation is the most important and most neglected GST activity. We include it in every monthly filing service we provide.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">What are the two routes for GST export refund — and which is better?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">Exporters have two options under GST:<br><br><strong>Route 1: IGST Payment + Refund</strong><br>Export with payment of IGST → file GSTR-1 with Table 6A → GSTR-3B with IGST paid → Shipping Bill is automatically your refund claim at ICEGATE → Customs validates GSTN-ICEGATE match → Refund credited to bank.<br>Best for: Businesses with limited ITC balance and want auto-processing without RFD-01 filing.<br><br><strong>Route 2: LUT + ITC Refund (RFD-01)</strong><br>File LUT → export without paying IGST → ITC accumulates → file RFD-01 on GST portal → officer processes refund after document verification.<br>Best for: Exporters with significant input ITC accumulation and those who prefer not to pay IGST upfront.<br><br><strong>Key consideration:</strong> The IGST refund route has specific matching requirements — shipping bill number, port code, and invoice details must exactly match between GSTR-1 and the Shipping Bill at ICEGATE. Mismatches result in error codes (SB001, SB105, etc.) that block the refund. We resolve these proactively.<div class="fi-tip">💡 LUT route generally offers better cash flow for established exporters. IGST route is simpler and more automated for new exporters.</div></div></div></div>
+          </div>
+        </div>
+
+        <!-- LITIGATION & AUDIT -->
+        <div id="faq-lit" class="fpanel">
+          <div class="faq-list">
+            <div class="fi open"><div class="fi-q" onclick="fi(this)">I received a GST Show Cause Notice (SCN). What should I do — and what happens if I ignore it?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">Ignoring a GST SCN is the most costly mistake a business can make. Here's what happens if you don't respond:<ul><li>GST officer passes an ex-parte order (DRC-07) confirming the demand at the maximum proposed amount</li><li>Penalty of 10% to 100% of tax (depending on whether it's Section 73 — non-fraud or Section 74 — fraud/suppression)</li><li>Interest at 18% p.a. accrues on the full demand from the original due date</li><li>Recovery proceedings start — bank account attachment, recovery from your customers</li></ul><strong>The right approach:</strong><ul><li>Read the notice fully — identify Section 73 or 74, the demand amount, and the response deadline (typically 15–30 days)</li><li>Compile supporting documents — returns, books, invoices</li><li>Prepare a legally sound reply addressing each point specifically</li><li>File the reply before the deadline</li></ul>Even if there is a genuine error in your returns, a voluntary payment with a good Section 73 reply significantly reduces penalty from 100% to 10%.<div class="fi-tip">💡 Share the notice with us on WhatsApp immediately — same-day assessment at no charge. Time is critical.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">What is a GST Departmental Audit (Section 65) and what should I expect?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">A GST departmental audit under Section 65 is initiated by CGST/SGST officers to examine a taxpayer's records, returns, and accounts — to verify correctness of turnover declared, taxes paid, ITC claimed, and refunds received.<br><br><strong>Procedure:</strong><ul><li>15 days prior notice is given in Form GST ADT-01</li><li>Audit is conducted at your place of business</li><li>Must be completed within 3 months from commencement, extendable by 6 more months</li><li>At conclusion, the officer communicates findings in Form GST ADT-02</li></ul><strong>Common triggers for GST departmental audit:</strong><ul><li>Significant ITC claims vs low output tax</li><li>Large mismatch between GSTR-1 and GSTR-3B</li><li>High refund claims</li><li>E-way bill mismatches or missing bills</li><li>Random risk-based selection by GSTN analytics</li></ul><strong>What we do when your audit is triggered:</strong><ul><li>Pre-audit preparation — organise all records, run reconciliations, identify and remediate issues proactively</li><li>Represent you at audit proceedings</li><li>Handle officer queries and document requests</li><li>Manage post-audit SCN if issued</li></ul><div class="fi-tip">💡 Being well-prepared before the audit starts — rather than scrambling after the notice — dramatically reduces the chance of a SCN being issued and demand being raised.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">What is the GST appeal process? Can I appeal against a GST demand order?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">Yes — you have the right to appeal against any GST demand or penalty order. The appeal hierarchy is:<br><br><strong>1. First Appeal — Appellate Authority (APL-01)</strong><br>Filed within 3 months of the order. Pre-deposit of 10% of the disputed tax amount required (capped at ₹25 crore per case).<br><br><strong>2. GST Appellate Tribunal (GSTAT) — now operational from September 2025</strong><br>If First Appeal is unfavorable. Pre-deposit of 20% of the disputed amount (capped at ₹50 crore total).<br><br><strong>3. High Court &amp; Supreme Court</strong><br>For questions of law. Requires filing a writ petition or SLP.<br><br><strong>We handle:</strong> First Appeals and GSTAT matters with physical representation in Bangalore and Gurgaon, and online filing of appeals for clients across India. High Court and SC matters are handled through our associated advocates network.<div class="fi-tip">💡 Appeals are time-critical — missing the 3-month window results in the demand becoming final and payable. Contact us immediately if you receive an adverse order.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">What is an IT Appeal (CIT-A) and when should I file one?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">An appeal before the Commissioner of Income Tax (Appeals) — now called JCIT(A) for smaller taxpayers — is the primary recourse when you disagree with an assessment or penalty order by the Income Tax Assessing Officer (AO).<br><br><strong>File an IT appeal when:</strong><ul><li>Assessment order under Section 143(3) makes an addition you disagree with</li><li>AO disallows an expense you legitimately claimed</li><li>Penalty is levied under Section 270A or 271 that you want to contest</li><li>Reassessment under Section 147/148 results in a demand you believe is incorrect</li></ul><strong>Time limit:</strong> Within 30 days of the date of service of the order. Extensions can be granted for sufficient cause.<br><br><strong>Pre-deposit:</strong> 20% of disputed demand must be paid before appeal is admitted (this can be waived in cases of genuine hardship).<br><br>If CIT(A) order is unfavorable, the next step is ITAT — Income Tax Appellate Tribunal. We handle both levels with physical hearings in Bangalore and Gurgaon.</div></div></div>
+          </div>
+        </div>
+
+        <!-- EXPORT & IEC -->
+        <div id="faq-exp" class="fpanel">
+          <div class="faq-list">
+            <div class="fi open"><div class="fi-q" onclick="fi(this)">What is an IEC Code and is it mandatory for my export business?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">An Importer-Exporter Code (IEC) is a 10-digit code issued by the DGFT (Directorate General of Foreign Trade) that is the fundamental requirement for any business engaged in importing or exporting goods from India. Since 2017, IEC is linked to the entity's PAN.<br><br><strong>IEC is mandatory when:</strong><ul><li>Your business physically imports or exports goods</li><li>You want to receive payment in foreign currency for services from abroad (for some types)</li><li>You're claiming export incentives, drawback, or IGST refunds on exports</li></ul><strong>IEC is NOT required if:</strong><ul><li>Exports are of goods where no foreign exchange is involved</li><li>Exports of personal goods below specified limits</li><li>Government-specified exempted categories</li></ul>IEC is a one-time registration but must be updated annually (April–June) on the DGFT portal — failing to update renders it inactive, blocking customs clearance.<div class="fi-tip">💡 Even if your first export is months away, register your IEC early — it's required before any shipment clears customs and before ICEGATE registration can be completed.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">What is ICEGATE and why do I need to register on it?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">ICEGATE (Indian Customs Electronic Gateway) is the national portal of Indian Customs, managed by CBIC. It is used for:<ul><li>Electronic filing of Shipping Bills (export declarations)</li><li>Electronic filing of Bills of Entry (import declarations)</li><li>Online payment of Customs Duty</li><li>IGST refund tracking and processing for exporters</li><li>e-Sanchit — electronic submission of supporting documents to Customs</li><li>Real-time shipment tracking at ports</li></ul><strong>Registration is mandatory for:</strong> Any business that files its own Shipping Bills or Bills of Entry directly at Customs. Businesses using a licensed Customs Broker for all their shipments may not need individual registration but benefit from having their own ICEGATE login for tracking and IGST refund monitoring.<br><br><strong>Prerequisites for ICEGATE registration:</strong> Valid IEC, GSTIN, and a Digital Signature Certificate (DSC).<div class="fi-tip">💡 ICEGATE and GSTN are linked — IGST refunds on exports flow automatically only when your Shipping Bill data on ICEGATE matches your GSTR-1 data exactly. Mismatches block refunds — we handle these regularly.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">Should I export under LUT or pay IGST and claim refund?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">Both routes are valid for zero-rated exports. The choice depends on your cash flow and compliance readiness:<br><br><strong>LUT Route (preferred for most exporters):</strong><ul><li>File annual LUT before first export of the year</li><li>Export without paying IGST — zero tax upfront</li><li>Accumulated ITC claimed via RFD-01</li><li>Better cash flow — no upfront outflow</li><li>Requires precise reconciliation and RFD-01 filing; officer review involved</li></ul><strong>IGST Payment + Refund Route:</strong><ul><li>Pay IGST on export invoices</li><li>Refund auto-processed via Shipping Bill + GSTR data match at ICEGATE</li><li>Simpler but ties up cash in IGST payment</li><li>Refund is auto-credited once GSTN-ICEGATE validation succeeds</li></ul><strong>Common blocker for IGST refund:</strong> Shipping Bill errors (wrong invoice number, incorrect port code, HSN mismatch between GSTR-1 and Shipping Bill). We proactively resolve these error codes before they delay your refund.<div class="fi-tip">💡 LUT is almost always the better option for exporters with regular shipments — it preserves working capital. We handle annual LUT renewal as a routine service.</div></div></div></div>
+          </div>
+        </div>
+
+        <!-- MCA & AUDIT -->
+        <div id="faq-mca" class="fpanel">
+          <div class="faq-list">
+            <div class="fi open"><div class="fi-q" onclick="fi(this)">Pvt Ltd vs LLP vs OPC — which structure is right for my business?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai"><strong>Private Limited Company</strong> — choose this if:<ul><li>You plan to raise external funding (VC, angel, PE — these can only invest in companies)</li><li>You have co-founders with equity ownership structure</li><li>You want enterprise clients (most prefer contracting with companies)</li><li>You're building for scale or eventual acquisition/IPO</li></ul>Trade-off: Higher annual compliance cost — statutory audit mandatory regardless of turnover, MCA filings, board meetings required.<br><br><strong>LLP</strong> — choose this if:<ul><li>You're a professional services firm (CA firm, consulting, design, law)</li><li>You want limited liability without heavy company compliance</li><li>You want flexible profit sharing</li><li>No mandatory audit (unless turnover above ₹40L or capital above ₹25L)</li></ul><strong>OPC (One Person Company)</strong> — choose this if:<ul><li>You're a solo founder who wants limited liability without needing a second person</li><li>Note: Must convert to Pvt Ltd if turnover exceeds ₹2 crore</li></ul><div class="fi-tip">💡 Tell us your business plan — type, expected turnover, whether you plan to raise funding — and we'll give you a specific recommendation free of charge.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">What are the mandatory annual compliances for a Private Limited Company?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">Every Private Limited Company must comply annually — regardless of activity, turnover, or whether the company made any profit:<ul><li><strong>Statutory Audit:</strong> Mandatory by independent CA under Section 139. Must be complete before AGM.</li><li><strong>AGM:</strong> Must be held within 6 months of financial year end (i.e., by 30 September for April–March companies).</li><li><strong>AOC-4:</strong> Financial statements filed with MCA within 30 days of AGM.</li><li><strong>MGT-7/7A:</strong> Annual return filed with MCA within 60 days of AGM.</li><li><strong>ADT-1:</strong> Auditor appointment notified to MCA within 15 days of AGM.</li><li><strong>DIR-3 KYC:</strong> Annual KYC for every DIN holder — by 30 September.</li><li><strong>Income Tax Return:</strong> By 31 October (if audit applicable) or 31 July.</li></ul><strong>Penalty for non-filing AOC-4 and MGT-7:</strong> ₹100/day per form with no cap. After 2+ years of non-filing, ROC may issue strike-off notice. Directors of struck-off companies are disqualified for 5 years.<div class="fi-tip">💡 Even if your company was inactive all year, all these filings are mandatory. Non-compliance doesn't "reset" — it accumulates.</div></div></div></div>
+
+            <div class="fi"><div class="fi-q" onclick="fi(this)">What is MSME / Udyam Registration and what are the practical benefits?<div class="fi-ico">+</div></div><div class="fi-a"><div class="fi-ai">Udyam Registration is a free, online, lifetime registration on the Udyam portal that formally recognises your business as a Micro, Small, or Medium Enterprise. Benefits include:<ul><li><strong>Section 43B(h) — 45-day payment protection:</strong> Buyers who delay payment beyond 45 days to MSMEs cannot deduct the expense for Income Tax — this gives MSMEs meaningful leverage on payment terms</li><li><strong>CGTSME Credit Guarantee:</strong> Collateral-free loans up to ₹2 crore</li><li><strong>Priority sector lending:</strong> Banks mandated to lend a percentage to MSMEs — better loan rates</li><li><strong>Government tender MSME reserved quota:</strong> Many government tenders have MSME preference</li><li><strong>Trademark fee discount:</strong> Significant reduction in trademark filing fee for MSMEs</li><li><strong>MUDRA loans, state MSME schemes, capital subsidy</strong></li></ul>No annual renewal needed — just update the annual return on the Udyam portal (turnover and investment details). Classification is based on investment + turnover criteria — Micro (investment up to ₹1Cr, turnover up to ₹5Cr), Small (₹10Cr/₹50Cr), Medium (₹50Cr/₹250Cr).<div class="fi-tip">💡 Udyam registration has zero government fee and takes 1–4 days. There is no reason to skip it if you qualify.</div></div></div></div>
+          </div>
+        </div>
+
+        <!-- PROCESS BANNER -->
+        <div style="background:var(--navy);border-radius:16px;padding:44px;margin-top:52px;display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center" class="up">
+          <div>
+            <div style="font-family:'Playfair Display',serif;font-size:30px;color:#fff;line-height:1.2;margin-bottom:14px;letter-spacing:-.2px">Still Not Sure<br><em style="color:#60a5fa">What You Need?</em></div>
+            <div style="font-size:14px;color:rgba(255,255,255,.45);line-height:1.8;font-weight:300">Every business situation is unique. The FAQs above cover common scenarios, but your specific combination of business type, state, turnover, and compliance history may have nuances. Our team handles these queries every day. Send us a WhatsApp message with your situation — honest answer within 2–3 hours, at no charge.</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:16px">
+            <div style="display:flex;gap:13px;align-items:flex-start"><div style="width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:14px;color:#93c5fd;flex-shrink:0">1</div><div><div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:3px">Describe your situation</div><div style="font-size:12px;color:rgba(255,255,255,.38)">WhatsApp or form — business type, what you need, your city</div></div></div>
+            <div style="display:flex;gap:13px;align-items:flex-start"><div style="width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:14px;color:#93c5fd;flex-shrink:0">2</div><div><div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:3px">We assess and respond</div><div style="font-size:12px;color:rgba(255,255,255,.38)">Correct tier, specific checklist, realistic timeline, transparent fee</div></div></div>
+            <div style="display:flex;gap:13px;align-items:flex-start"><div style="width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:14px;color:#93c5fd;flex-shrink:0">3</div><div><div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:3px">You decide — no pressure</div><div style="font-size:12px;color:rgba(255,255,255,.38)">No payment until you confirm. No obligation to proceed.</div></div></div>
+            <div style="display:flex;gap:13px;align-items:flex-start"><div style="width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:14px;color:#93c5fd;flex-shrink:0">4</div><div><div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:3px">We handle everything</div><div style="font-size:12px;color:rgba(255,255,255,.38)">From documents to acknowledgements — you focus on your business</div></div></div>
+          </div>
+        </div>
+
+      </div><!-- /faq right -->
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CONTACT
+══════════════════════════════════════ -->
+<section id="contact">
+  <div class="w">
+    <div class="ey up"><div class="ey-t">Get in Touch</div></div>
+    <h2 class="sh up">Let's Get Your<br><em>Compliance Sorted</em></h2>
+    <div class="contact-grid">
+      <div class="c-left up">
+        <div class="ci"><div class="ci-ico">💬</div><div><div class="ci-l">WhatsApp (Fastest)</div><div class="ci-v">+91 [Your Number]</div><div class="ci-s">2–3 hour response Mon–Sat, 9 AM – 7 PM IST. Best channel for quick queries and document sharing.</div></div></div>
+        <div class="ci"><div class="ci-ico">📧</div><div><div class="ci-l">Email</div><div class="ci-v">info@filingsforu.com</div><div class="ci-s">For detailed written queries and document submission</div></div></div>
+        <div class="ci"><div class="ci-ico">📍</div><div><div class="ci-l">Bangalore</div><div class="ci-v">Bangalore, Karnataka</div><div class="ci-s">Physical hearing representation at CGST/SGST, CIT(A), ITAT Bangalore &amp; GSTAT. Full local registrations (BBMP, Karnataka PT, Shop Act).</div></div></div>
+        <div class="ci"><div class="ci-ico">📍</div><div><div class="ci-l">Gurgaon</div><div class="ci-v">Gurgaon, Haryana</div><div class="ci-s">Physical hearing representation at CGST/SGST Gurgaon, CIT(A) Gurgaon, ITAT Delhi bench &amp; GSTAT. All central filings (ROC Delhi jurisdiction).</div></div></div>
+        <div class="c-pledge">
+          <div class="cp-t">Our Commitment</div>
+          <div class="cp-d">We don't over-promise or send vague responses. When you reach out, you get an honest assessment — the right tier, the precise requirements, a realistic timeline, and a transparent fee — all before any payment is made. We work only on matters where we can do them properly, and we tell you upfront if something is outside our scope.</div>
+        </div>
+      </div>
+
+      <div class="c-form up">
+        <div class="cf-top">
+          <div class="cf-t">Send Us a Message</div>
+          <div class="cf-s">Describe your requirement — we'll respond on WhatsApp with a complete plan and fee. No obligation.</div>
+        </div>
+        <div class="cf-body">
+          <div class="frow">
+            <div class="fg"><label>First Name</label><input type="text" placeholder="First name"></div>
+            <div class="fg"><label>Last Name</label><input type="text" placeholder="Last name"></div>
+          </div>
+          <div class="fg"><label>Phone / WhatsApp *</label><input type="tel" placeholder="+91 98XXX XXXXX"></div>
+          <div class="fg"><label>Email</label><input type="email" placeholder="your@email.com"></div>
+          <div class="frow">
+            <div class="fg"><label>City / Location</label><select><option value="">Select</option><option>Bangalore</option><option>Gurgaon</option><option>Delhi NCR</option><option>Mumbai</option><option>Hyderabad</option><option>Chennai</option><option>Other</option></select></div>
+            <div class="fg"><label>Practice Area</label><select><option value="">Select</option><option>Income Tax</option><option>GST</option><option>MCA / Company</option><option>Export / IEC / ICEGATE</option><option>Audit &amp; Assurance</option><option>GST Litigation / Audit</option><option>IT Litigation / Appeal</option><option>Local — Bangalore</option><option>Not Sure</option></select></div>
+          </div>
+          <div class="fg"><label>Tell Us More (Optional)</label><textarea placeholder="Brief description — type of business, what you need, any deadline or urgency, specific questions for our team"></textarea></div>
+          <button class="btn-submit">Send Message →</button>
+          <p class="cf-note">No payment at this stage. Your data is kept strictly confidential. Submitting this form creates no payment obligation — fee and scope confirmed before we begin.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <div class="foot-in">
+    <div class="ft">
+      <div>
+        <div class="f-logo">Filings<span>ForU</span></div>
+        <p class="f-about">Expert-assisted Income Tax, GST, MCA, Export compliance, Audit &amp; Litigation services. Pan India for all filings and online matters. Physical representation in Bangalore and Gurgaon. CA when the work genuinely demands it — not by default.</p>
+        <div class="f-locs"><span class="floc">🌐 Pan India</span><span class="floc">📍 Bangalore</span><span class="floc">📍 Gurgaon</span></div>
+      </div>
+      <div>
+        <div class="f-ct">Income Tax</div>
+        <ul class="f-ul">
+          <li><a href="#services">ITR Filing</a></li>
+          <li><a href="#services">TDS Returns</a></li>
+          <li><a href="#services">IT Notice Reply</a></li>
+          <li><a href="#services">Tax Audit (44AB)</a></li>
+          <li><a href="#services">IT Appeal / ITAT</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="f-ct">GST</div>
+        <ul class="f-ul">
+          <li><a href="#services">GST Registration</a></li>
+          <li><a href="#services">GST Returns</a></li>
+          <li><a href="#services">LUT &amp; GST Refund</a></li>
+          <li><a href="#services">GST SCN / Notice</a></li>
+          <li><a href="#services">GST Dept Audit</a></li>
+          <li><a href="#services">GST Appeal</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="f-ct">MCA &amp; Export</div>
+        <ul class="f-ul">
+          <li><a href="#services">Company / LLP</a></li>
+          <li><a href="#services">MCA Annual Filings</a></li>
+          <li><a href="#services">MSME / Udyam</a></li>
+          <li><a href="#services">Statutory Audit</a></li>
+          <li><a href="#services">IEC Code / ICEGATE</a></li>
+          <li><a href="#services">BBMP, FSSAI</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="f-ct">Company</div>
+        <ul class="f-ul">
+          <li><a href="#tiers">How It Works</a></li>
+          <li><a href="#geo">Our Coverage</a></li>
+          <li><a href="#faq">FAQs</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fb">
+      <div class="f-copy">© 2026 FilingsForU. All rights reserved. Pan India · Bangalore · Gurgaon.</div>
+      <div class="f-disc">CA involvement is limited to services where an ICAI-registered CA is legally required. Standard filings are handled by qualified compliance professionals. Timelines are estimates subject to government portal and authority processing times. Physical representations available in Bangalore and Gurgaon only.</div>
+    </div>
+  </div>
+</footer>
+
+<!-- WA FLOAT -->
+<div class="wa" id="wa">
+  <a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="wa-btn">
+    <span>💬</span>WhatsApp Us
+  </a>
+</div>
+
+<script>
+// Area tabs
+function showArea(id,btn){
+  document.querySelectorAll('.apanel').forEach(p=>p.classList.remove('on'));
+  document.querySelectorAll('.atab').forEach(b=>b.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  btn.classList.add('on');
+}
+// FAQ category
+function showFaq(id,btn){
+  document.querySelectorAll('.fpanel').forEach(p=>p.classList.remove('on'));
+  document.querySelectorAll('.fcat').forEach(b=>b.classList.remove('on'));
+  document.getElementById('faq-'+id).classList.add('on');
+  btn.classList.add('on');
+  const first=document.getElementById('faq-'+id).querySelector('.fi');
+  if(first){
+    document.getElementById('faq-'+id).querySelectorAll('.fi').forEach(i=>i.classList.remove('open'));
+    first.classList.add('open');
+  }
+}
+// FAQ item toggle
+function fi(el){
+  const item=el.parentElement;
+  const isOpen=item.classList.contains('open');
+  const list=item.closest('.faq-list');
+  list.querySelectorAll('.fi').forEach(i=>i.classList.remove('open'));
+  if(!isOpen) item.classList.add('open');
+}
+// Tier buttons hero
+document.querySelectorAll('.tier-opt').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    btn.closest('.tier-row').querySelectorAll('.tier-opt').forEach(b=>b.classList.remove('sel'));
+    btn.classList.add('sel');
+  });
+});
+// Scroll reveal
+const obs=new IntersectionObserver((entries)=>{
+  entries.forEach((e,i)=>{
+    if(e.isIntersecting) setTimeout(()=>e.target.classList.add('in'),i*60);
+  });
+},{threshold:0.06});
+document.querySelectorAll('.up').forEach(el=>obs.observe(el));
+// WA float
+const waEl=document.getElementById('wa');
+window.addEventListener('scroll',()=>{
+  const y=window.scrollY;
+  const ft=document.querySelector('footer').getBoundingClientRect().top;
+  waEl.classList.toggle('show',y>500&&ft>120);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FilingsForU.com — Expert CA Services for Your Business</title>
+    <meta name="description"
+        content="FilingsForU.com offers expert Chartered Accountant services including company registration, GST filing, tax compliance, and more. Get help from experienced CAs today.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">Filings<span>ForU</span>.com</a>
+            <div class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('active')">
+                <span></span><span></span><span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#start-business">About</a>
+                <a href="#faq">FAQs</a>
+                <a href="#footer" class="nav-cta">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Get An Expert <span>CA</span> For Your Business</h1>
+                    <p>FilingsForU.com is your trusted CA firm offering comprehensive financial services. From company
+                        registration to complex tax litigation — our team of experienced Chartered Accountants is ready
+                        to guide your business at every step.</p>
+                    <div class="hero-cta-group">
+                        <a href="#footer" class="btn btn-primary">
+                            Get Help
+                            <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                        <a href="#services" class="btn btn-outline">Explore Services</a>
+                    </div>
+                    <div class="hero-trust">
+                        <div class="hero-trust-item">
+                            <div class="trust-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                            </div>
+                            <span>10,000+ Businesses Served</span>
+                        </div>
+                        <div class="hero-trust-item">
+                            <div class="trust-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                            </div>
+                            <span>100% Compliance Guaranteed</span>
+                        </div>
+                        <div class="hero-trust-item">
+                            <div class="trust-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </div>
+                            <span>Expert CAs On Call</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-form-card">
+                    <h3>Talk to an Expert</h3>
+                    <p class="form-subtitle">Get free consultation from our Chartered Accountants</p>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="hero-name">Your Name</label>
+                            <input type="text" id="hero-name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="hero-email">Email Address</label>
+                            <input type="email" id="hero-email" placeholder="you@company.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="hero-phone">Phone Number</label>
+                            <div class="phone-input-wrapper">
+                                <span class="phone-prefix">+91</span>
+                                <input type="tel" id="hero-phone" placeholder="98765 43210" maxlength="10"
+                                    pattern="[0-9]{10}" title="Please enter exactly 10 digits"
+                                    oninput="this.value=this.value.replace(/[^0-9]/g,'');if(this.value.length>10)this.value=this.value.slice(0,10)">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="hero-service">Service Needed</label>
+                            <select id="hero-service">
+                                <option value="">Select a service</option>
+                                <option>Company Registration</option>
+                                <option>GST Registration</option>
+                                <option>GST Return Filing</option>
+                                <option>TDS Return Filing</option>
+                                <option>Trade License</option>
+                                <option>Bank Account Assistance</option>
+                                <option>HR & Payroll</option>
+                                <option>Trademark Protection</option>
+                                <option>MCA Compliance</option>
+                                <option>Tax Appeal &amp; Litigation</option>
+                                <option>Others</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Get Help →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <section id="services" class="services-section section-padding">
+        <div class="container">
+            <div class="services-header">
+                <h2>Comprehensive Business Solutions</h2>
+                <p>Everything you need to launch, scale, and protect your business — under one roof with expert CAs.</p>
+            </div>
+
+            <!-- Category: Business Setup -->
+            <div class="service-category">
+                <div class="category-label setup">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                    </svg>
+                    Business Setup
+                </div>
+                <div class="services-grid">
+                    <a href="services/company-registration.html" class="service-card">
+                        <div class="card-icon" style="background:#dbeafe;">
+                            <svg stroke="#2563eb" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>Company Registration</h3>
+                            <p>End-to-end incorporation for Private Limited, LLP, OPC & more. Launch your business with
+                                structural compliance from day one.</p>
+                        </div>
+                        <span class="card-arrow">→</span>
+                    </a>
+                    <a href="services/bank-account-assistance.html" class="service-card">
+                        <div class="card-icon" style="background:#d1fae5;">
+                            <svg stroke="#059669" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>Bank Account Assistance</h3>
+                            <p>Fast-track your corporate banking setup. We leverage our partner networks to get your
+                                accounts running instantly.</p>
+                        </div>
+                        <span class="card-arrow">→</span>
+                    </a>
+                    <a href="services/trade-license.html" class="service-card">
+                        <div class="card-icon" style="background:#fef3c7;">
+                            <svg stroke="#d97706" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>Trade License</h3>
+                            <p>Navigate local civic regulations effortlessly. We procure operational permits tailored to
+                                your specific industry.</p>
+                        </div>
+                        <span class="card-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Category: Tax & Compliance -->
+            <div class="service-category">
+                <div class="category-label tax">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    Tax & Compliance
+                </div>
+                <div class="services-grid">
+                    <a href="services/gst-registration.html" class="service-card">
+                        <div class="card-icon" style="background:#e0e7ff;">
+                            <svg stroke="#4f46e5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>GST Registration</h3>
+                            <p>Seamless GST onboarding — we manage the paperwork and portal compliance so you can trade
+                                legally and securely.</p>
+                        </div>
+                        <span class="card-arrow">→</span>
+                    </a>
+                    <a href="services/gst-return-filing.html" class="service-card">
+                        <div class="card-icon" style="background:#ede9fe;">
+                            <svg stroke="#7c3aed" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>GST Return Filing</h3>
+                            <p>Accurate, optimized, and timely GST filings. Eliminate reconciliation errors and keep
+                                your input tax credits flowing.</p>
+                        </div>
+                        <span class="card-arrow">→</span>
+                    </a>
+                    <a href="services/tds-return-filing.html" class="service-card">
+                        <div class="card-icon" style="background:#ffe4e6;">
+                            <svg stroke="#e11d48" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16l3.5-2 3.5 2 3.5-2 3.5 2zM10 8.5a.5.5 0 11-1 0 .5.5 0 011 0zm5 5a.5.5 0 11-1 0 .5.5 0 011 0z" />
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>TDS Return Filing</h3>
+                            <p>Flawless tax deduction compliance. We manage TDS calculations, payments, and quarterly
+                                filings to prevent penalties.</p>
+                        </div>
+                        <span class="card-arrow">→</span>
+                    </a>
+                    <a href="services/mca-compliance.html" class="service-card">
+                        <div class="card-icon" style="background:#ccfbf1;">
+                            <svg stroke="#0d9488" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z" />
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>MCA Compliance</h3>
+                            <p>Stay ahead of the Ministry of Corporate Affairs. Annual returns, board resolutions, and
+                                all statutory filings handled.</p>
+                        </div>
+                        <span class="card-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Category: Business Support -->
+            <div class="service-category">
+                <div class="category-label support">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                    Business Support
+                </div>
+                <div class="services-grid">
+                    <a href="services/hr-payroll.html" class="service-card">
+                        <div class="card-icon" style="background:#cffafe;">
+                            <svg stroke="#0891b2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>HR & Payroll Processing</h3>
+                            <p>Automate your workforce management. Precision payroll, PF/ESI compliance, and seamless
+                                salary disbursements.</p>
+                        </div>
+                        <span class="card-arrow">→</span>
+                    </a>
+                    <a href="services/trademark-protection.html" class="service-card">
+                        <div class="card-icon" style="background:#fce7f3;">
+                            <svg stroke="#db2777" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.956 11.956 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>Trademark Protection</h3>
+                            <p>Safeguard your intellectual property. We conduct searches, file applications, and defend
+                                your brand's unique identity.</p>
+                        </div>
+                        <span class="card-arrow">→</span>
+                    </a>
+                    <a href="services/tax-appeal-litigation.html" class="service-card">
+                        <div class="card-icon" style="background:#fee2e2;">
+                            <svg stroke="#dc2626" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" />
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>Tax Appeal & Litigation</h3>
+                            <p>Expert representation for GST and Income Tax disputes. Strategic advisory to resolve
+                                complex departmental notices.</p>
+                        </div>
+                        <span class="card-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== START YOUR BUSINESS IN INDIA ========== -->
+    <section id="start-business" class="start-business section-padding">
+        <div class="container">
+            <div class="start-business-header">
+                <h2>Start Your Business in <span>India</span></h2>
+                <p>India is one of the fastest-growing economies in the world. Whether you're a domestic entrepreneur or
+                    a foreign investor, setting up a business here is simpler than ever — with the right guidance.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Choose Your Structure</h3>
+                    <p>Select the right entity — Private Limited, LLP, OPC, or Sole Proprietorship based on your
+                        business goals and scale.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Register Your Company</h3>
+                    <p>Incorporate your business online through the MCA portal. Get your CIN, PAN & TAN within days with
+                        expert CA assistance.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Get Compliant</h3>
+                    <p>Apply for GST registration, open a current account, obtain trade licenses, and complete all
+                        regulatory requirements.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Scale & Grow</h3>
+                    <p>With ongoing compliance, tax optimization, and expert advisory — focus on growth while we handle
+                        the paperwork.</p>
+                </div>
+            </div>
+            <div class="start-business-cta">
+                <a href="#footer" class="btn btn-primary">Get Started Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ SECTION ========== -->
+    <section id="faq" class="faq-section section-padding">
+        <div class="container">
+            <div class="faq-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions about our services</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>What services does FilingsForU.com offer?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            FilingsForU.com offers a wide range of professional CA services including Company
+                            Registration
+                            (Private Limited, LLP, OPC), GST Registration & Return Filing, TDS Return Filing, Trade
+                            License, Bank Account Assistance, HR & Payroll Processing, Trademark Protection, MCA
+                            Compliance, and Tax Appeal & Litigation support. Our expert Chartered Accountants handle
+                            everything from incorporation to complex tax disputes.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>How long does company registration take in India?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            With FilingsForU.com, a Private Limited Company registration typically takes 7–15 business
+                            days, depending on document readiness and government processing times. LLP registration can
+                            be completed within 10–14 days. We fast-track the process by handling all paperwork, DSC
+                            issuance, name approval, and MCA filings on your behalf.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Do I need GST registration for my business?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            GST registration is mandatory if your annual turnover exceeds ₹40 lakhs (₹20 lakhs for
+                            service providers and special category states). It's also compulsory for inter-state supply,
+                            e-commerce sellers, and businesses paying reverse charge. Even if not mandatory, voluntary
+                            registration can help you claim input tax credits and appear more professional to clients.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>What documents are required for company registration?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            For Private Limited Company registration, you'll need: PAN card and Aadhaar card of all
+                            directors, passport-size photos, address proof (utility bill or bank statement), registered
+                            office address proof (rent agreement or ownership documents), and Digital Signature
+                            Certificate (DSC). Our team guides you through the entire documentation process.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>How much do your services cost?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Our service fees are transparent and competitive. Pricing varies based on the service you
+                            require and the complexity of your case. We offer free initial consultations where our CAs
+                            assess your needs and provide an exact quote with no hidden charges. Contact us through the
+                            form below to get a personalized estimate.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Can I get a consultation before signing up?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Absolutely! We offer free consultations with our expert Chartered Accountants. Simply fill
+                            out the contact form or call us, and our team will schedule a convenient time to discuss
+                            your business needs, recommend the right services, and answer all your questions — no
+                            obligations, no pressure.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Filings<span>ForU</span>.com</h3>
+                    <p>Your trusted partner for all business compliance, registration, and financial services across
+                        India. Expert Chartered Accountants ready to help.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                            </svg></a>
+                        <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+                            </svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z" />
+                            </svg></a>
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none"
+                                    stroke="rgba(255,255,255,.7)" stroke-width="2" />
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01" fill="none"
+                                    stroke="rgba(255,255,255,.7)" stroke-width="2" />
+                            </svg></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services/company-registration.html">Company Registration</a></li>
+                        <li><a href="services/gst-registration.html">GST Registration</a></li>
+                        <li><a href="services/gst-return-filing.html">GST Return Filing</a></li>
+                        <li><a href="services/trademark-protection.html">Trademark Protection</a></li>
+                        <li><a href="services/hr-payroll.html">HR & Payroll</a></li>
+                        <li><a href="#faq">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-form">
+                    <h4>Get In Touch</h4>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <input type="text" id="footer-name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="footer-email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <div class="phone-input-wrapper">
+                                <span class="phone-prefix">+91</span>
+                                <input type="tel" id="footer-phone" placeholder="98765 43210" maxlength="10"
+                                    pattern="[0-9]{10}" title="Please enter exactly 10 digits"
+                                    oninput="this.value=this.value.replace(/[^0-9]/g,'');if(this.value.length>10)this.value=this.value.slice(0,10)">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="footer-message" placeholder="How can we help?" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FilingsForU.com — All rights reserved. Expert CA services across India.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== FLOATING CTA ========== -->
+    <div class="floating-cta">
+        <a href="#footer">
+            <svg viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            Book Consultation
+        </a>
+    </div>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script>
+        // FAQ Accordion
+        function toggleFaq(el) {
+            const item = el.parentElement;
+            const answer = item.querySelector('.faq-answer');
+            const isActive = item.classList.contains('active');
+            document.querySelectorAll('.faq-item').forEach(faq => {
+                faq.classList.remove('active');
+                faq.querySelector('.faq-answer').style.maxHeight = null;
+            });
+            if (!isActive) {
+                item.classList.add('active');
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+            }
+        }
+
+        // Smooth nav scroll & active state
+        document.querySelectorAll('.nav-links a[href^="#"]').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.nav-links').classList.remove('active');
+            });
+        });
+
+        // Phone validation for all forms
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function (e) {
+                const phoneInput = form.querySelector('input[type="tel"]');
+                if (phoneInput && phoneInput.value.length > 0 && phoneInput.value.length !== 10) {
+                    e.preventDefault();
+                    phoneInput.setCustomValidity('Please enter exactly 10 digits');
+                    phoneInput.reportValidity();
+                } else if (phoneInput) {
+                    phoneInput.setCustomValidity('');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
